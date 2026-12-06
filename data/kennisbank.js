@@ -377,8 +377,8 @@ Links naar wetten.overheid.nl openen de tekst die vandaag geldt. Voor een dossie
    {titel:'Blinqx V&H: eBlinqx Volmacht',url:'https://verzekeringhypotheek.blinqx.tech/oplossingen/eblinqx/volmacht'},
    {titel:'Blinqx V&H: nieuws over eBlinqx Hypotheekadvies',url:'https://verzekeringhypotheek.blinqx.tech/nieuws/blinqx-verzekering-hypotheek-bundelt-hypotheeksoftware'},
    {titel:'Blinqx V&H: Academy (trainingen en webinars)',url:'https://verzekeringhypotheek.blinqx.tech/academy'},
-   {titel:'Kennisbank eBlinqx (Faster Forward)',url:'https://support.fasterforward.nl/'},
-   {titel:'Release notes eBlinqx en Elements',url:'https://support.fasterforward.nl/releasenotes/'},
+   {titel:'Kennisbank eBlinqx (Faster Forward)',url:'https://support-eblinqx-connect.nl/'},
+   {titel:'Release notes eBlinqx en Elements',url:'https://support-eblinqx-connect.nl/releasenotes/'},
    {titel:'Kennisbank Adviesbox',url:'https://support.adviesbox.nl/portal/nl/kb/adviesbox-online'},
    {titel:'Kennisbank Finly (eBlinqx CRM)',url:'https://www.getfinly.com/kennisbank'},
    {titel:'Supportsite Finly (Blinqx V&H)',url:'https://support-finly.vh.blinqx.tech/nl/'},
@@ -402,7 +402,7 @@ De centrale supportpagina noemt één telefoonnummer: 085 018 00 69, bereikbaar 
 Oudere handleidingen noemen soms nog de telefoonnummers van vóór de overname (bijvoorbeeld van Faster Forward, Intersoftware of Finly). Gebruik bij twijfel het nummer en het mailadres van de centrale supportpagina.
 
 ## De producten in het kort
-- eBlinqx (Connect / V&H): het centrale platform voor klantbeheer, dossiers, workflows, HDN-berichten, documenten en het klantportaal (Uwkluis). Opvolger van Elements van Faster Forward. Handleidingen en release notes staan in de kennisbank van Faster Forward (support.fasterforward.nl).
+- eBlinqx (Connect / V&H): het centrale platform voor klantbeheer, dossiers, workflows, HDN-berichten, documenten en het klantportaal (Uwkluis). Opvolger van Elements van Faster Forward. Handleidingen en release notes staan in de kennisbank van Faster Forward (support-eblinqx-connect.nl).
 - eBlinqx Hypotheekadvies (Fastlane): het adviespakket voor hypotheekadvies. Blinqx brengt DIAS Advies, Adviesbox Online en Fastlane onder deze naam samen binnen eBlinqx. Wijzigingen in de leennormen (zoals de Tijdelijke regeling hypothecair krediet) worden in het pakket verwerkt.
 - Adviesbox: adviespakket van het voormalige Intersoftware, online (Adviesbox Online) en als lokale installatie. Adviesbox blijft los beschikbaar voor kantoren die niet in de cloud willen werken. De kennisbank staat op support.adviesbox.nl; in het programma meld je een probleem via het vraagteken. Zie ook het artikel over de koppeling met eBlinqx.
 - CRM (Finly): CRM met dashboard, dossiers, agenda, schermdelen en klantformulieren, met koppelingen naar onder meer ANVA. Handleidingen staan in de kennisbank op getfinly.com en op de supportsite van Finly. Zie ook het artikel over Finly-klantformulieren.
@@ -424,14 +424,14 @@ De Blinqx Academy biedt klassikale trainingen, webinars en e-learnings, onder me
 ## Tip
 Zet in je eigen werkinstructie per pakket het juiste mailadres en de keuze in het menu. Vermeld bij een melding altijd je kantoor, het product, het klant- of dossiernummer (zonder onnodige persoonsgegevens) en een schermafbeelding van de foutmelding.
 
-Bron: openbare zoekresultaten van verzekeringhypotheek.blinqx.tech (supportpagina, productpagina's, nieuws), support.fasterforward.nl, support.adviesbox.nl, getfinly.com, findata.nl en yes-co.nl op 2 oktober 2026. De pagina's zelf konden bij het opstellen niet worden geopend. Controleer nummers en mailadressen op de supportpagina voordat je ze doorgeeft.`},
+Bron: openbare zoekresultaten van verzekeringhypotheek.blinqx.tech (supportpagina, productpagina's, nieuws), support-eblinqx-connect.nl, support.adviesbox.nl, getfinly.com, findata.nl en yes-co.nl op 2 oktober 2026. De pagina's zelf konden bij het opstellen niet worden geopend. Controleer nummers en mailadressen op de supportpagina voordat je ze doorgeeft.`},
  {id:'k14',cat:'crm',titel:'Finly (eBlinqx CRM): klantformulieren en waar je hulp vindt',auteur:'u6',datum:'2026-10-02T23:30:00',herzienVoor:'2027-04-02',bron:null,gecontroleerd:false,
   kw:'finly eblinqx crm formulieren klantformulieren schademelding opzegging finconnect kennisbank support trainingen nazorg',
   links:[
    {titel:'Supportsite Finly (Blinqx V&H)',url:'https://support-finly.vh.blinqx.tech/nl/'},
    {titel:'Finly: kennisbank en handleidingen eBlinqx CRM',url:'https://www.getfinly.com/kennisbank'},
    {titel:'Finly: klantformulieren',url:'https://www.getfinly.com/kennisbank/klant-formulieren'},
-   {titel:'Faster Forward: gemakkelijk formulieren toesturen met Finly',url:'https://support.fasterforward.nl/kennisbank/gemakkelijk-formulieren-toesturen-met-finly/'},
+   {titel:'Faster Forward: gemakkelijk formulieren toesturen met Finly',url:'https://support-eblinqx-connect.nl/kennisbank/gemakkelijk-formulieren-toesturen-met-finly/'},
    {titel:'Finly: Finconnect FAQ',url:'https://www.getfinly.com/finconnect-faq'},
    {titel:'Blinqx V&H: supportoverzicht',url:'https://blinqx.tech/sectoren-overzicht/verzekering-hypotheek/support'},
    {titel:'Blinqx V&H: supportpagina (mail en keuzemenu)',url:'https://verzekeringhypotheek.blinqx.tech/support'},
@@ -482,9 +482,9 @@ Bron: openbare zoekresultaten over de kennisbank van Finly, Faster Forward en de
    {titel:'Adviesbox: taxatie-aanvraag naar NTS',url:'https://support.adviesbox.nl/portal/nl/kb/articles/nationale-taxatie-service'},
    {titel:'Adviesbox: koppeling NWWI voor taxaties',url:'https://support.adviesbox.nl/portal/nl/kb/articles/koppeling-nwwi-voor-taxatieaanvragen'},
    {titel:'Adviesbox: melding Klasse niet geregistreerd',url:'https://support.adviesbox.nl/portal/nl/kb/articles/klasse-niet-geregistreerd'},
-   {titel:'Faster Forward: Adviesbox Online instellen en gebruiken',url:'https://support.fasterforward.nl/kennisbank/adviesbox-online-instellen-en-gebruiken/'},
-   {titel:'Faster Forward: Adviespakketten gekoppeld aan eBlinqx',url:'https://support.fasterforward.nl/kennisbank/welke-adviespakketten-koppelt-eblinqx/'},
-   {titel:'Faster Forward: Fastlane Advies gebruiken',url:'https://support.fasterforward.nl/kennisbank/fastlane-advies-gebruiken/'},
+   {titel:'Faster Forward: Adviesbox Online instellen en gebruiken',url:'https://support-eblinqx-connect.nl/kennisbank/adviesbox-online-instellen-en-gebruiken/'},
+   {titel:'Faster Forward: Adviespakketten gekoppeld aan eBlinqx',url:'https://support-eblinqx-connect.nl/kennisbank/welke-adviespakketten-koppelt-eblinqx/'},
+   {titel:'Faster Forward: Fastlane Advies gebruiken',url:'https://support-eblinqx-connect.nl/kennisbank/fastlane-advies-gebruiken/'},
    {titel:'Adviesbox Online: aan de slag (support Adviesbox)',url:'https://support.adviesbox.nl/portal/nl/kb/adviesbox-online/algemeen/aan-de-slag-met-adviesbox-online'},
    {titel:'Adviesbox: HDN-verkeer instellen als nieuwe gebruiker',url:'https://support.adviesbox.nl/portal/nl/kb/articles/hoe-zorg-ik-er-als-nieuwe-gebruiker-van-adviesbox-online-voor-dat-mijn-hdn-verkeer-verzonden-kan-worden'},
    {titel:'Blinqx V&H: supportpagina (mail en keuzemenu)',url:'https://verzekeringhypotheek.blinqx.tech/support'},
@@ -595,5 +595,5 @@ De koppeling tussen Adviesbox Online en eBlinqx loopt via een GUID. Let op de na
 ## Wat hier (nog) niet in staat
 - Over brondata via Ockto, een ANVA-koppeling en de werking van verzekeringsschermen (ORV, AOV, woonlastenverzekering) in Adviesbox gaven de zoekresultaten te weinig bevestigde stappen. Kijk daarvoor in het helpcentrum of vraag het na bij support.
 
-Bron: de kennisbank van Adviesbox (support.adviesbox.nl), de kennisbank van Faster Forward (support.fasterforward.nl) en de supportpagina van Blinqx V&H, in eigen woorden samengevat uit openbare zoekresultaten op 2 oktober 2026. Het nieuwe helpcentrum (support-adviesbox.vh.blinqx.tech) kon niet worden geopend. Menupaden kunnen per versie verschillen; controleer de stappen in je eigen omgeving voordat je ze als werkinstructie gebruikt.`},
+Bron: de kennisbank van Adviesbox (support.adviesbox.nl), de kennisbank van Faster Forward (support-eblinqx-connect.nl) en de supportpagina van Blinqx V&H, in eigen woorden samengevat uit openbare zoekresultaten op 2 oktober 2026. Het nieuwe helpcentrum (support-adviesbox.vh.blinqx.tech) kon niet worden geopend. Menupaden kunnen per versie verschillen; controleer de stappen in je eigen omgeving voordat je ze als werkinstructie gebruikt.`},
 ];

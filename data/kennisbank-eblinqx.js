@@ -2,15 +2,15 @@
  *
  * Aanvulling op data/kennisbank.js met praktijkartikelen over eBlinqx (voorheen Faster Forward Elements)
  * en Quinn, de AI-assistent van Blinqx Verzekering & Hypotheek.
- * In eigen woorden samengevat uit openbare zoekresultaten van support.fasterforward.nl en
+ * In eigen woorden samengevat uit openbare zoekresultaten van support-eblinqx-connect.nl en
  * verzekeringhypotheek.blinqx.tech op 2 oktober 2026. Menupaden en instellingen kunnen per release wijzigen.
  * Alle artikelen zijn concept (gecontroleerd:false) tot goedkeuring door compliance.
  */
 window.KENNISBANK=(window.KENNISBANK||[]).concat([
  {id:'k50',cat:'adv',titel:'eBlinqx en Quinn: werken met dossiers, mail en taken',auteur:'u6',datum:'2026-10-02T23:00:00',herzienVoor:'2027-04-02',bron:null,gecontroleerd:false,
   kw:'eBlinqx Quinn Quinn Mail Voice to Text gespreksopname AI e-mail koppelen taken workflow werkgroep behandelaar dossier agenda Microsoft 365 On Route app standaardtekst tags campagne SMART Faster Forward Elements',
-  links:[{titel:'Quinn Mail: koppelen, taken aanmaken en reply (support.fasterforward.nl)',url:'https://support.fasterforward.nl/kennisbank/quinn-mail-koppelen-taken-aanmaken-en-reply/'},{titel:'Gespreksopname omzetten naar acties',url:'https://support.fasterforward.nl/kennisbank/gespreksopname-omzetten-naar-acties/'},{titel:'Quinn Mail (Blinqx V&H)',url:'https://verzekeringhypotheek.blinqx.tech/oplossingen/quinn-mail'},{titel:'AI bij Blinqx V&H',url:'https://verzekeringhypotheek.blinqx.tech/ai'},{titel:'Taak aanmaken',url:'https://support.fasterforward.nl/kennisbank/hoe-maak-ik-een-taak-aan/'},{titel:'On Route app gebruiken',url:'https://support.fasterforward.nl/kennisbank/functionaliteiten-faster-forward-on-route-app'}],
-  body:`eBlinqx is het kantoorsysteem (CRM, polis- en hypotheekadministratie) van Blinqx Verzekering & Hypotheek. Het pakket heette eerder Faster Forward Elements; in de helpcentrumartikelen op support.fasterforward.nl kom je beide namen nog tegen. Quinn is de naam die Blinqx gebruikt voor zijn AI-assistent binnen eBlinqx. Dit artikel beschrijft hoe dossiers, mail, taken en Quinn in de dagelijkse praktijk samenhangen.
+  links:[{titel:'Quinn Mail: koppelen, taken aanmaken en reply (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/kennisbank/quinn-mail-koppelen-taken-aanmaken-en-reply/'},{titel:'Gespreksopname omzetten naar acties',url:'https://support-eblinqx-connect.nl/kennisbank/gespreksopname-omzetten-naar-acties/'},{titel:'Quinn Mail (Blinqx V&H)',url:'https://verzekeringhypotheek.blinqx.tech/oplossingen/quinn-mail'},{titel:'AI bij Blinqx V&H',url:'https://verzekeringhypotheek.blinqx.tech/ai'},{titel:'Taak aanmaken',url:'https://support-eblinqx-connect.nl/kennisbank/hoe-maak-ik-een-taak-aan/'},{titel:'On Route app gebruiken',url:'https://support-eblinqx-connect.nl/kennisbank/functionaliteiten-faster-forward-on-route-app'}],
+  body:`eBlinqx is het kantoorsysteem (CRM, polis- en hypotheekadministratie) van Blinqx Verzekering & Hypotheek. Het pakket heette eerder Faster Forward Elements; in de helpcentrumartikelen op support-eblinqx-connect.nl kom je beide namen nog tegen. Quinn is de naam die Blinqx gebruikt voor zijn AI-assistent binnen eBlinqx. Dit artikel beschrijft hoe dossiers, mail, taken en Quinn in de dagelijkse praktijk samenhangen.
 
 ## Wat is Quinn precies?
 
@@ -66,11 +66,11 @@ Quinn Mail werd in het helpcentrum als pilot omschreven; aanmelden ging via quin
 
 - Laat AI-voorstellen nooit ongezien de deur uit: Quinn bereidt voor, jij blijft verantwoordelijk voor het advies en de klantcommunicatie.
 - Leg mailboxinstellingen per team vast (wie mag wat, welke mailbox maakt automatisch taken), zodat taken niet dubbel ontstaan.
-- Volg de release notes op support.fasterforward.nl: functies en menupaden veranderen regelmatig.`},
+- Volg de release notes op support-eblinqx-connect.nl: functies en menupaden veranderen regelmatig.`},
 
  {id:'k51',cat:'adv',titel:'eBlinqx: polis- en schadebeheer en berichtenverkeer (ADN, HDN)',auteur:'u6',datum:'2026-10-02T23:00:00',herzienVoor:'2027-04-02',bron:null,gecontroleerd:false,
   kw:'eBlinqx ADN Aplaza prolongatie mutatie mutatievoorstel mutatieconflict POR-codes provisie marges tussenpersoonincasso maatschappijincasso bedrijfscertificaat Solera schademelding schadedossier HDN AX OX DA SX Hypotheekadvies Fastlane Adviesbox Figlo Findesk Ockto Uwkluis Digimap',
-  links:[{titel:'ADN Module gebruiken',url:'https://support.fasterforward.nl/kennisbank/1-prolongatie-import/'},{titel:'ADN berichten ontvangen (inrichten)',url:'https://support.fasterforward.nl/kennisbank/adn-berichten-ontvangen/'},{titel:'Mutatievoorstellen aanmaken',url:'https://support.fasterforward.nl/kennisbank/mutatievoorstellen-aanmaken/'},{titel:'Schademelding aanmaken en verwerken',url:'https://support.fasterforward.nl/kennisbank/schademelding-aanmaken-en-verwerken/'},{titel:'Inkomende en uitgaande HDN berichten verwerken',url:'https://support.fasterforward.nl/kennisbank/hdn-inbox/'},{titel:'Adviespakketten gekoppeld aan eBlinqx',url:'https://support.fasterforward.nl/kennisbank/welke-adviespakketten-koppelt-eblinqx/'},{titel:'Ockto koppeling gebruiken en instellen',url:'https://support.fasterforward.nl/kennisbank/ockto-koppeling/'}],
+  links:[{titel:'ADN Module gebruiken',url:'https://support-eblinqx-connect.nl/kennisbank/1-prolongatie-import/'},{titel:'ADN berichten ontvangen (inrichten)',url:'https://support-eblinqx-connect.nl/kennisbank/adn-berichten-ontvangen/'},{titel:'Mutatievoorstellen aanmaken',url:'https://support-eblinqx-connect.nl/kennisbank/mutatievoorstellen-aanmaken/'},{titel:'Schademelding aanmaken en verwerken',url:'https://support-eblinqx-connect.nl/kennisbank/schademelding-aanmaken-en-verwerken/'},{titel:'Inkomende en uitgaande HDN berichten verwerken',url:'https://support-eblinqx-connect.nl/kennisbank/hdn-inbox/'},{titel:'Adviespakketten gekoppeld aan eBlinqx',url:'https://support-eblinqx-connect.nl/kennisbank/welke-adviespakketten-koppelt-eblinqx/'},{titel:'Ockto koppeling gebruiken en instellen',url:'https://support-eblinqx-connect.nl/kennisbank/ockto-koppeling/'}],
   body:`Een groot deel van het werk in eBlinqx draait om berichten van en naar verzekeraars en geldverstrekkers. Dit artikel zet de belangrijkste stromen op een rij: ADN en Aplaza voor schadeverzekeringen, HDN voor hypotheken en de koppelingen voor brondata.
 
 ## ADN en Aplaza: prolongaties en mutaties ontvangen
@@ -129,7 +129,7 @@ Quinn Mail werd in het helpcentrum als pilot omschreven; aanmelden ging via quin
 
  {id:'k52',cat:'adv',titel:'eBlinqx: inloggen, gebruikers, beveiliging en AVG',auteur:'u6',datum:'2026-10-02T23:00:00',herzienVoor:'2027-04-02',bron:null,gecontroleerd:false,
   kw:'eBlinqx inloggen two factor authentication 2FA MFA Google Authenticator wachtwoord resetten gebruikers aanmaken rechten mutatiebevoegd dossierhistorie AVG verwijderen export Wwft zkr iDIN PEP sanctiecheck support storing status',
-  links:[{titel:'Two factor authentication',url:'https://support.fasterforward.nl/kennisbank/two-factor-authentication/'},{titel:'Wachtwoord en MFA resetten',url:'https://support.fasterforward.nl/kennisbank/wachtwoord-en-two-factor-authentication-mfa-resetten/'},{titel:'Rechten aan laten passen',url:'https://support.fasterforward.nl/kennisbank/rechten-aan-laten-passen/'},{titel:'AVG en eBlinqx, veel gestelde vragen',url:'https://support.fasterforward.nl/kennisbank/avg-en-eblinqx-veel-gestelde-vragen/'},{titel:'Klanten verifiëren en controleren met zkr.',url:'https://support.fasterforward.nl/kennisbank/klanten-verifieren-met-debiteurenzeker/'},{titel:'Supportbeleid',url:'https://support.fasterforward.nl/supportbeleid/'}],
+  links:[{titel:'Two factor authentication',url:'https://support-eblinqx-connect.nl/kennisbank/two-factor-authentication/'},{titel:'Wachtwoord en MFA resetten',url:'https://support-eblinqx-connect.nl/kennisbank/wachtwoord-en-two-factor-authentication-mfa-resetten/'},{titel:'Rechten aan laten passen',url:'https://support-eblinqx-connect.nl/kennisbank/rechten-aan-laten-passen/'},{titel:'AVG en eBlinqx, veel gestelde vragen',url:'https://support-eblinqx-connect.nl/kennisbank/avg-en-eblinqx-veel-gestelde-vragen/'},{titel:'Klanten verifiëren en controleren met zkr.',url:'https://support-eblinqx-connect.nl/kennisbank/klanten-verifieren-met-debiteurenzeker/'},{titel:'Supportbeleid',url:'https://support-eblinqx-connect.nl/supportbeleid/'}],
   body:`Een kantoorsysteem vol klantdata vraagt om strak toegangsbeheer. Dit artikel beschrijft hoe inloggen, gebruikersbeheer en de privacyfuncties in eBlinqx werken, en wat je doet bij een storing.
 
 ## Inloggen met tweestapsverificatie
@@ -247,7 +247,7 @@ Quinn Mail werd in het helpcentrum als pilot omschreven; aanmelden ging via quin
 - Het product heet sinds de bundeling van Blinqx eBlinqx Hypotheekadvies; de tab Fastlane is in de omgeving hernoemd naar Hypotheekadvies.`},
  {id:'k411',cat:'adv',titel:'eBlinqx release 20 oktober 2026: dataverbruik, e-mailboxen, schadeverzekering en taken',auteur:'u6',datum:'2026-10-20T14:00:00',herzienVoor:'2027-01-20',bron:null,gecontroleerd:false,
   kw:'eBlinqx release 20 oktober 2026 dataverbruik managementinformatie opslag IP-adres uitloggen klantportaal IMAP POP3 Office365 e-mailmanager authenticeren allen beantwoorden collectiviteit premiebetaler takenoverzicht kantoor SEPA AI e-mail dossier Finly API',
-  links:[{titel:'Release 20 oktober 2026: inzicht dataverbruik en verbeteringen Klantportaal, e-mail en inloggen (support.fasterforward.nl)',url:'https://support.fasterforward.nl/inzicht-dataverbruik-en-verbeteringen-klantportaal-e-mail-en-inloggen/'},{titel:'Managementinformatie (support.fasterforward.nl)',url:'https://support.fasterforward.nl/kennisbank/managementinformatie/'},{titel:'Systeemstatus eBlinqx',url:'https://status.fasterforward.nl/'}],
+  links:[{titel:'Release 20 oktober 2026: inzicht dataverbruik en verbeteringen Klantportaal, e-mail en inloggen (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/inzicht-dataverbruik-en-verbeteringen-klantportaal-e-mail-en-inloggen/'},{titel:'Managementinformatie (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/kennisbank/managementinformatie/'},{titel:'Systeemstatus eBlinqx',url:'https://status.fasterforward.nl/'}],
   body:`Samenvatting in eigen woorden van de releasebeschrijving van eBlinqx (kantoorsysteem van Blinqx Verzekering & Hypotheek) van dinsdag 20 oktober 2026. Het bericht is op 16 oktober 2026 geplaatst op de supportsite. Dit is geen officiële releasenote; lees het bronbericht voor de actuele details en controleer na de release wat er in jouw omgeving is veranderd.
 
 ## Inloggen en beveiliging
@@ -418,7 +418,7 @@ Quinn Mail werd in het helpcentrum als pilot omschreven; aanmelden ging via quin
 
  {id:'k416',cat:'adv',titel:'eBlinqx releases juli t/m september 2026: Uwkluis, Quinn en AI-gebruik',auteur:'u6',datum:'2026-10-20T17:00:00',herzienVoor:'2027-01-20',bron:null,gecontroleerd:false,
   kw:'eBlinqx releasenotes juli augustus september 2026 Uwkluis Klantportaal Quinn AI-gebruik dashboard Voorkeurscluster HDN SignRequest facturen Aplaza bankgarantie portefeuillewaarde',
-  links:[{titel:'Releasenotes eBlinqx (support.fasterforward.nl)',url:'https://support.fasterforward.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
+  links:[{titel:'Releasenotes eBlinqx (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
   body:`Samenvatting in eigen woorden van de openbare releasenotes van eBlinqx (en Elements) van Blinqx Verzekering & Hypotheek. Het is geen officiële releasenote; de brontekst is leidend. Controleer na een release in je eigen omgeving wat er is veranderd en leg vast vanaf wanneer je met de nieuwe versie werkt.
 
 ## Release 22 september 2026 (gepubliceerd 18 september)
@@ -517,7 +517,7 @@ Let op:
 
  {id:'k417',cat:'adv',titel:'eBlinqx releases april t/m juni 2026: performance en HDN 26',auteur:'u6',datum:'2026-10-20T17:00:00',herzienVoor:'2027-01-20',bron:null,gecontroleerd:false,
   kw:'eBlinqx releasenotes april mei juni 2026 performance HDN 26 PortefeuilleSignalen documenten vergelijken',
-  links:[{titel:'Releasenotes eBlinqx (support.fasterforward.nl)',url:'https://support.fasterforward.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
+  links:[{titel:'Releasenotes eBlinqx (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
   body:`Samenvatting in eigen woorden van de openbare releasenotes van eBlinqx (en Elements) van Blinqx Verzekering & Hypotheek. Het is geen officiële releasenote; de brontekst is leidend. Controleer na een release in je eigen omgeving wat er is veranderd en leg vast vanaf wanneer je met de nieuwe versie werkt.
 
 ## Release 23 juni 2026 (gepubliceerd 19 juni): performance
@@ -595,7 +595,7 @@ Let op:
 
  {id:'k418',cat:'adv',titel:'eBlinqx releases januari t/m maart 2026: boekhouding, gespreksopname en AI-koppeling',auteur:'u6',datum:'2026-10-20T17:00:00',herzienVoor:'2027-01-20',bron:null,gecontroleerd:false,
   kw:'eBlinqx releasenotes januari februari maart 2026 boekhouding facturatie administratie IBAN mandaat gespreksopname AI e-mail koppelen documenten vergelijken bankgarantie Nationale Waarborg',
-  links:[{titel:'Releasenotes eBlinqx (support.fasterforward.nl)',url:'https://support.fasterforward.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
+  links:[{titel:'Releasenotes eBlinqx (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
   body:`Samenvatting in eigen woorden van de openbare releasenotes van eBlinqx (en Elements) van Blinqx Verzekering & Hypotheek. Het is geen officiële releasenote; de brontekst is leidend. Controleer na een release in je eigen omgeving wat er is veranderd en leg vast vanaf wanneer je met de nieuwe versie werkt.
 
 ## Release 26 maart 2026 (gepubliceerd 25 maart, update 10 april)
@@ -684,7 +684,7 @@ Let op:
 
  {id:'k419',cat:'adv',titel:'eBlinqx releases augustus t/m november 2025: HDN-certificaten, omnummeren en documentcontrole',auteur:'u6',datum:'2026-10-20T17:00:00',herzienVoor:'2027-01-20',bron:null,gecontroleerd:false,
   kw:'eBlinqx releasenotes 2025 augustus september oktober november HDN certificaten omnummeren documentcontrole FinRust gespreksopname Quinn pensioenkaart',
-  links:[{titel:'Releasenotes eBlinqx (support.fasterforward.nl)',url:'https://support.fasterforward.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
+  links:[{titel:'Releasenotes eBlinqx (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
   body:`Samenvatting in eigen woorden van de openbare releasenotes van eBlinqx (en Elements) van Blinqx Verzekering & Hypotheek. Het is geen officiële releasenote; de brontekst is leidend. Controleer na een release in je eigen omgeving wat er is veranderd en leg vast vanaf wanneer je met de nieuwe versie werkt.
 
 ## Samenvattingen in eigen woorden, nieuwste release bovenaan. Datums volgens het archief van de supportsite.
@@ -809,7 +809,7 @@ Let op:
 
  {id:'k420',cat:'adv',titel:'eBlinqx releases januari t/m juli 2025: Office 365, HDN25 en pensioenkaart',auteur:'u6',datum:'2026-10-20T17:00:00',herzienVoor:'2027-01-20',bron:null,gecontroleerd:false,
   kw:'eBlinqx releasenotes 2025 januari februari maart mei juli Office 365 HDN25 pensioenkaart MyTP betalingsoverzicht Finly Uwkluis Voogd Yes-co',
-  links:[{titel:'Releasenotes eBlinqx (support.fasterforward.nl)',url:'https://support.fasterforward.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
+  links:[{titel:'Releasenotes eBlinqx (support-eblinqx-connect.nl)',url:'https://support-eblinqx-connect.nl/releasenotes/'},{titel:'Overzicht releasenotes Blinqx Verzekering & Hypotheek',url:'https://verzekeringhypotheek.blinqx.tech/releasenotes'}],
   body:`Samenvatting in eigen woorden van de openbare releasenotes van eBlinqx (en Elements) van Blinqx Verzekering & Hypotheek. Het is geen officiële releasenote; de brontekst is leidend. Controleer na een release in je eigen omgeving wat er is veranderd en leg vast vanaf wanneer je met de nieuwe versie werkt.
 
 ## Klantrelaties, eigen risico en zelf accounts beheren (4 juli 2025)
