@@ -19,13 +19,13 @@ const VERBODEN = [
   { re: /berekenhet/i, why: 'nooit verwijzen naar berekenhet' },
   { re: /localStorage|sessionStorage/, why: 'geen browseropslag (Google Sites-embed)' },
   { re: /BWBR0024281/, why: 'verkeerde wetscode: de Wwft is BWBR0024282' },
-  { re: /NHG-kostengrens(?!')/i, why: 'heet sinds 2024 NHG-grens (alleen als zoekterm toegestaan)' },
+  { re: /NHG-kostengrens(?!')/i, why: 'heet sinds 2024 NHG-grens (alleen als zoekterm toegestaan)', behalve: ['data/support-eblinqx.js'] }, // titels van de supportsite van Blinqx staan er letterlijk in
   { re: /<script[^>]+src=["']https?:/i, why: 'geen externe scripts' },
 ];
 
 for (const v of VERBODEN) {
   test(`consistentie: ${v.why}`, () => {
-    const treffers = ALLE.filter(b => v.re.test(b.t)).map(b => b.p);
+    const treffers = ALLE.filter(b => v.re.test(b.t) && !(v.behalve || []).includes(b.p.split(path.sep).join('/'))).map(b => b.p);
     expect(treffers, `${v.why}: ${treffers.join(', ')}`).toEqual([]);
   });
 }

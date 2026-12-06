@@ -605,6 +605,7 @@ const KB_DEMO={k1:{views:188,nuttig:{u1:1,u2:1,u3:1,u4:1,u5:1,u7:1}},k2:{views:4
    hulpmiddelen, zoeken, favorieten). De arrays blijven dezelfde objecten; ze worden na het laden gevuld. */
 const KENNIS_BESTANDEN=[
  'data/rekentools-index.js',
+ 'data/support-eblinqx.js',
  'data/kennisbank.js',
  'data/kennisbank-planning.js',
  'data/kennisbank-geldverstrekkers.js',
@@ -1232,6 +1233,8 @@ function autoAnswer(v,force,live){
   for(const f of FAQ){const s=scoreMatch(q,f.vraag+' '+(f.tags||[]).join(' '),f.antwoord);if(s>=MIN_SCORE)hits.push({type:'faq',id:f.id,titel:f.vraag,snippet:trunc(f.antwoord),score:s});}
   for(const h of HULP){const s=scoreMatch(q,h.titel+' '+h.kw,h.tekst);if(s>=MIN_SCORE)hits.push({type:'hulp',url:h.url,titel:h.titel,snippet:h.tekst,score:s+0.2});}
   for(const h of SUPPORT){const s=scoreMatch(q,h.titel+' '+h.kw,h.sam);if(s>=MIN_SCORE)hits.push({type:'support',url:h.url,bron:h.bron,titel:h.titel,snippet:h.sam,score:s});}
+  /* Supportartikelen van Blinqx (support-eblinqx-connect.nl): alleen titel, korte beschrijving en link */
+  const SB=window.SUPPORT_EBLINQX_BASIS||'';for(const [prod,titel,pad,sam] of (window.SUPPORT_EBLINQX||[])){const s=scoreMatch(q,titel,sam);if(s>=MIN_SCORE)hits.push({type:'support',url:SB+pad,bron:'Support Blinqx: '+prod,titel,snippet:sam,score:s-0.1});}
   hits.sort((a,b)=>b.score-a.score);
   /* maximaal 2 FAQ-treffers; de best passende rekenhulp krijgt altijd een plek */
   const gekozen=[];let nFaq=0;const hulp=hits.find(h=>h.type==='hulp');
