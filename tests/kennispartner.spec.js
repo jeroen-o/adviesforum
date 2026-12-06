@@ -38,16 +38,18 @@ test('artikel: statische pagina en forumweergave nodigen uit om te claimen', asy
   expect(fouten).toEqual([]);
 });
 
-test('woningdata-tools: zeven tools met bronlink en kennisbankartikel', async ({ page }) => {
+test('woningdata-tools: negen tools met bronlink en kennisbankartikel of verwijzing naar Adviesforum', async ({ page }) => {
   const fouten = await volgFouten(page);
   await page.goto('/woningtools.html');
   const kaarten = page.locator('#tools article');
-  await expect(kaarten).toHaveCount(7);
-  for (const d of ['woningcijfer.nl', 'pandwise.nl', 'funderingscijfer.nl', 'klimaatcijfer.nl', 'hypotheekcijfer.nl', 'duurzaamheidsprofiel.nl', 'adviseurstools.nl']) {
+  await expect(kaarten).toHaveCount(9);
+  for (const d of ['woningcijfer.nl', 'pandwise.nl', 'funderingscijfer.nl', 'klimaatcijfer.nl', 'hypotheekcijfer.nl', 'duurzaamheidsprofiel.nl', 'adviseurstools.nl', 'acception.nl', 'finrecht.nl']) {
     await expect(page.locator(`#tools a[href*="${d}"]`)).toHaveAttribute('rel', 'noopener');
   }
   const links = await page.locator('#tools a[href^="kennisbank/"]').evaluateAll(l => l.map(a => a.getAttribute('href')));
   expect(links.length).toBeGreaterThanOrEqual(7);
+  await expect(page.locator('#tools article', { hasText: 'Acception' }).locator('a[href="voorwaarden-vergelijker.html"]')).toHaveCount(1);
+  await expect(page.locator('#tools article', { hasText: 'FINrecht' }).locator('a[href="wetgeving.html"]')).toHaveCount(1);
   for (const l of links) expect(fs.existsSync(path.join(ROOT, l)), l).toBe(true);
   expect(fouten).toEqual([]);
 });
