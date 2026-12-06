@@ -131,6 +131,9 @@
       } else {
         kbHtml = '<b>Antwoord uit de kennisbank</b><p style="margin:8px 0 0">Er is geen passend artikel gevonden. Probeer je vraag anders te formuleren of zet hem door.</p>';
       }
+      var SB = window.SUPPORT_EBLINQX_BASIS || '', sup = null, ss = 0;
+      (window.SUPPORT_EBLINQX || []).forEach(function (r) { var s = score(q, r[1], r[3]); if (s > ss) { ss = s; sup = r; } });
+      if (sup && ss >= 1.5) kbHtml += '<div class="bron-sup klein" style="margin-top:12px;padding-top:10px;border-top:1px solid var(--lijn)"><b>Uit de supportsite van Blinqx (' + esc(sup[0]) + '):</b> <a href="' + esc(SB + sup[2]) + '" target="_blank" rel="noopener">' + esc(sup[1]) + '</a>' + (sup[3] ? '<br><span class="klein">' + esc(sup[3]) + '</span>' : '') + '</div>';
       $('kb-antwoord').innerHTML = kbHtml;
       var gelijk = opgelost.length ? opgelost : forum;
       $('vergelijk').innerHTML = lijstVragen(gelijk.filter(function (h) { return !voorstel || h.v.id !== voorstel.v.id; }), 4) || '<li class="klein">Geen vergelijkbare vragen gevonden.</li>';

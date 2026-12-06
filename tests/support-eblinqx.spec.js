@@ -1,0 +1,34 @@
+// Supportartikelen van Blinqx (data/support-eblinqx.js): alleen verwijzingen naar support-eblinqx-connect.nl, gebruikt in het
+// automatische antwoord op het forum en in het hulppaneel.
+const { test, expect } = require('@playwright/test');
+const fs = require('fs');
+const path = require('path');
+
+test('data/support-eblinqx.js: unieke paden en titels, alleen het eigen domein', () => {
+  const w = {};
+  new Function('window', fs.readFileSync(path.join(__dirname, '..', 'data', 'support-eblinqx.js'), 'utf8'))(w);
+  expect(w.SUPPORT_EBLINQX_BASIS).toBe('https://support-eblinqx-connect.nl/');
+  expect(w.SUPPORT_EBLINQX.length).toBeGreaterThan(2000);
+  const paden = new Set(), titels = new Set();
+  for (const [prod, titel, pad, sam] of w.SUPPORT_EBLINQX) {
+    expect(prod && titel && pad, pad).toBeTruthy();
+    expect(pad).not.toMatch(/^https?:/);
+    expect(paden.has(pad), pad).toBe(false); paden.add(pad);
+    expect(titels.has(titel.toLowerCase()), titel).toBe(false); titels.add(titel.toLowerCase());
+    expect(sam.length).toBeLessThanOrEqual(151);
+  }
+});
+
+test('hulppaneel toont een supportartikel van Blinqx bij een softwarevraag', async ({ page }) => {
+  await page.goto('/hulp.html');
+  await page.fill('#vraag', 'Hoe stel ik de Ockto koppeling in en hoe nodig ik klanten uit?');
+  await page.getByRole('button', { name: 'Zoek een antwoord' }).click();
+  const blok = page.locator('#kb-antwoord');
+  await expect(blok).toContainText('Uit de supportsite van Blinqx', { timeout: 20000 });
+  await expect(blok.locator('a[href^="https://support-eblinqx-connect.nl/"]').first()).toBeVisible();
+});
+
+test('het forum laadt de supportartikelen op de achtergrond', async ({ page }) => {
+  await page.goto('/index.html');
+  await page.waitForFunction(() => (window.SUPPORT_EBLINQX || []).length > 2000, null, { timeout: 20000 });
+});
