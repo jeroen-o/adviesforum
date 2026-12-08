@@ -42,6 +42,18 @@ test('regelgeving.json bevat het Belastingplan 2027 van FINrecht met status en b
   }
 });
 
+test('regelgeving.json bevat de tabellen van het Belastingplan 2026 van FINrecht', () => {
+  const d = require(path.join(ROOT, 'regelgeving.json'));
+  const b = d.onderwerpen.filter(o => o.id.startsWith('belastingplan2026.'));
+  expect(b.length).toBeGreaterThanOrEqual(30);
+  for (const o of b) {
+    expect(o.waarden.rijen.length, o.id).toBeGreaterThan(0);
+    expect(o.bronnen[0].url).toBe('https://finrecht.nl/belastingplan-2026.html');
+  }
+  const box1 = b.find(o => o.id === 'belastingplan2026.basistarieven-box-1-in-2026');
+  expect(box1.waarden.rijen[0]).toEqual(['Tarief box 1', '35,75%', '37,56%', '49,50%']);
+});
+
 function vraag(berichten) {
   return new Promise((ok, fout) => {
     const p = spawn(process.execPath, ['mcp/adviesforum-regelgeving/server.js'], { cwd: ROOT, env: { ...process.env, ADVIESFORUM_REGELGEVING: path.join(ROOT, 'regelgeving.json') } });
