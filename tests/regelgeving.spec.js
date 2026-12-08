@@ -31,6 +31,17 @@ test('regelgeving.json bevat de normen 2026 en 2027 van FINrecht met status en b
   expect(nhg.waarden['2027']).toBe('€ 500.000');
 });
 
+test('regelgeving.json bevat het Belastingplan 2027 van FINrecht met status en bron', () => {
+  const d = require(path.join(ROOT, 'regelgeving.json'));
+  const b = d.onderwerpen.filter(o => o.id.startsWith('belastingplan2027.'));
+  expect(b.length).toBeGreaterThanOrEqual(15);
+  for (const o of b) {
+    expect(o.status, o.id).toBeTruthy();
+    expect(o.waarden).toHaveProperty('2027');
+    expect(o.bronnen.some(x => x.url === 'https://finrecht.nl/belastingplan-2027.html'), o.id).toBe(true);
+  }
+});
+
 function vraag(berichten) {
   return new Promise((ok, fout) => {
     const p = spawn(process.execPath, ['mcp/adviesforum-regelgeving/server.js'], { cwd: ROOT, env: { ...process.env, ADVIESFORUM_REGELGEVING: path.join(ROOT, 'regelgeving.json') } });
