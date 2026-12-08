@@ -69,6 +69,27 @@ for (const k of Object.keys(NAMEN)) {
   });
 }
 
+// Normen 2026 en 2027 uit het normenoverzicht van FINrecht.nl (data/normen-2027.json: per regel de waarde voor 2026 en 2027,
+// de status en de bronnen). Status "Voorstel" kan nog wijzigen; "Nog niet bekend" heeft nog geen waarde voor 2027.
+const N27 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/normen-2027.json'), 'utf8'));
+const slug = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+const gezien = new Set();
+for (const r of N27.normen) {
+  let id = 'normen2027.' + slug(r.norm);
+  while (gezien.has(id)) id += '-2';
+  gezien.add(id);
+  onderwerpen.push({
+    id,
+    onderwerp: r.norm,
+    domein: r.groep,
+    waarden: { 2026: r['2026'], 2027: r['2027'] },
+    peildatum: N27.stand,
+    status: r.status,
+    bronnen: [...r.bronnen, { titel: N27.titel + ', stand ' + N27.stand, url: N27.bron }],
+    toelichting: r.toelichting || undefined,
+  });
+}
+
 const uit = {
   naam: 'Adviesforum regelgeving en normen',
   versie: 1,
@@ -76,7 +97,7 @@ const uit = {
   gecontroleerdOp: N._verificatiedatum,
   bron: 'https://adviesforum.nl/',
   licentie: 'Gebruik vrij met bronvermelding; controleer altijd de officiële bron en geef geen advies op basis van alleen dit bestand.',
-  let_op: 'Gegevens kunnen veranderen; onderwerpen met een status anders dan "bevestigd" zijn niet volledig gecontroleerd. Dit bestand is geen advies.',
+  let_op: 'Gegevens kunnen veranderen; onderwerpen met een status anders dan "bevestigd" of "Vastgesteld" zijn niet volledig gecontroleerd of nog niet definitief ("Voorstel" kan nog wijzigen). Dit bestand is geen advies.',
   bronnengroepen: { 'fiscaal-sociaal': N._bronnen.map(u => ({ titel: u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0], url: u })) },
   onderwerpen,
 };

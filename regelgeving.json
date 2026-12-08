@@ -5,7 +5,7 @@
  "gecontroleerdOp": "2026-10-02",
  "bron": "https://adviesforum.nl/",
  "licentie": "Gebruik vrij met bronvermelding; controleer altijd de officiële bron en geef geen advies op basis van alleen dit bestand.",
- "let_op": "Gegevens kunnen veranderen; onderwerpen met een status anders dan \"bevestigd\" zijn niet volledig gecontroleerd. Dit bestand is geen advies.",
+ "let_op": "Gegevens kunnen veranderen; onderwerpen met een status anders dan \"bevestigd\" of \"Vastgesteld\" zijn niet volledig gecontroleerd of nog niet definitief (\"Voorstel\" kan nog wijzigen). Dit bestand is geen advies.",
  "bronnengroepen": {
   "fiscaal-sociaal": [
    {
@@ -585,6 +585,1386 @@
    "gecontroleerdOp": "2026-10-02",
    "bronnengroep": "fiscaal-sociaal",
    "toelichting": "Percentages staan als percentage (35,75 = 35,75%). Bedragen in euro per jaar tenzij anders vermeld."
+  },
+  {
+   "id": "normen2027.afm-toetsrente-rentevast-10-jaar",
+   "onderwerp": "AFM-toetsrente (rentevast < 10 jaar)",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "5% (geldt 4e kwartaal 2026; gepubliceerd 15-09-2026)",
+    "2027": "nog niet bekend"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Nog niet bekend",
+   "bronnen": [
+    {
+     "titel": "AFM – Hypothecair krediet",
+     "url": "https://www.afm.nl/nl-nl/sector/kredietaanbieders/hypothecair-krediet"
+    },
+    {
+     "titel": "AFM – Toetsrente vierde kwartaal 2026 is 5%",
+     "url": "https://www.afm.nl/nl-nl/sector/actueel/2026/sep/sb-toetsrente"
+    },
+    {
+     "titel": "Trhk art. 3 lid 10 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0032503/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De AFM publiceert de toetsrente voor het 1e kwartaal 2027 medio december 2026; wettelijk minimum is 5%."
+  },
+  {
+   "id": "normen2027.maximale-ltv-hypotheek-t-o-v-woningwaarde",
+   "onderwerp": "Maximale LTV (hypotheek t.o.v. woningwaarde)",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "100% (106% bij energiebesparende voorzieningen)",
+    "2027": "100% (106% bij energiebesparende voorzieningen)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Trhk geconsolideerd 1-1-2026 (art. 5)",
+     "url": "https://wetten.overheid.nl/BWBR0032503/"
+    },
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2027 (Stcrt. 2026, 38415)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Boven 100% mag alleen worden meegefinancierd voor energiebesparende voorzieningen, tot 106% van de woningwaarde."
+  },
+  {
+   "id": "normen2027.extra-leenruimte-energielabel-aankoop-bedrag-buiten-financie",
+   "onderwerp": "Extra leenruimte energielabel (aankoop; bedrag buiten financieringslast)",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "E/F/G € 0; C/D € 5.000; A/B € 10.000; A+/A++ € 20.000; A+++ € 25.000; A++++ € 30.000; A++++ met energieprestatiegarantie ≥ 10 jaar € 40.000",
+    "2027": "E/F/G € 0; C/D € 5.000; A/B € 10.000; A+/A++ € 20.000; A+++ € 25.000; A++++ € 30.000; A++++ met energieprestatiegarantie ≥ 10 jaar € 40.000"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2026 (Stcrt. 2025, 36471)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-36471.pdf"
+    },
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2027 (Stcrt. 2026, 38415)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf"
+    },
+    {
+     "titel": "Trhk geconsolideerd 1-1-2026 (art. 4 lid 3)",
+     "url": "https://wetten.overheid.nl/BWBR0032503/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Bedragen per label zijn voor 2027 niet gewijzigd; de Wijzigingsregeling 2027 raakt art. 4 Trhk niet."
+  },
+  {
+   "id": "normen2027.extra-leenruimte-energiebesparende-maatregelen-bestaande-won",
+   "onderwerp": "Extra leenruimte energiebesparende maatregelen (bestaande woning)",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "E/F/G € 20.000; C/D € 15.000; A/B € 10.000; A+/A++ € 10.000; A+++ en A++++ € 0; zonder (geldig) label max. € 10.000",
+    "2027": "E/F/G € 20.000; C/D € 15.000; A/B € 10.000; A+/A++ € 10.000; A+++ en A++++ € 0; zonder (geldig) label max. € 10.000"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2026 (Stcrt. 2025, 36471)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-36471.pdf"
+    },
+    {
+     "titel": "Trhk geconsolideerd 1-1-2026 (art. 4 lid 4–5)",
+     "url": "https://wetten.overheid.nl/BWBR0032503/"
+    },
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2027 (Stcrt. 2026, 38415)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Komt bovenop de labelruimte voor aankoop en mag alleen voor energiebesparende voorzieningen worden gebruikt."
+  },
+  {
+   "id": "normen2027.alleenstaandencorrectie-bedrag-buiten-financieringslast",
+   "onderwerp": "Alleenstaandencorrectie (bedrag buiten financieringslast)",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "€ 17.000 (toetsinkomen > € 30.000; AOW-gerechtigd > € 29.000)",
+    "2027": "€ 18.000 (toetsinkomen > € 31.000, ook voor AOW-gerechtigden)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2027 (Stcrt. 2026, 38415)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf"
+    },
+    {
+     "titel": "Trhk geconsolideerd 1-1-2026 (art. 3 lid 8)",
+     "url": "https://wetten.overheid.nl/BWBR0032503/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Alleenstaanden mogen dit bedrag buiten beschouwing laten bij het bepalen van de financieringslast."
+  },
+  {
+   "id": "normen2027.weging-studieschuld",
+   "onderwerp": "Weging studieschuld",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "Werkelijk maandelijks termijnbedrag DUO, gebruteerd met factor 1,05 (toetsrente ≤ 2,000%) t/m 1,40 (≥ 6,001%)",
+    "2027": "Werkelijk maandelijks termijnbedrag DUO, gebruteerd met factor 1,05 (toetsrente ≤ 2,000%) t/m 1,40 (≥ 6,001%)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Trhk geconsolideerd 1-1-2026 (art. 3a)",
+     "url": "https://wetten.overheid.nl/BWBR0032503/"
+    },
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2027 (Stcrt. 2026, 38415)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Bij nog geen, nul- of verlaagd termijnbedrag rekent de aanbieder met actuele restschuld, rente en resterende looptijd."
+  },
+  {
+   "id": "normen2027.maximaal-aflossingsvrij-deel",
+   "onderwerp": "Maximaal aflossingsvrij deel",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "Trhk: geen norm; Gedragscode Hypothecaire Financieringen: max. 50% van de marktwaarde",
+    "2027": "Trhk: geen norm; Gedragscode Hypothecaire Financieringen: max. 50% van de marktwaarde"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "NVB – Gedragscode Hypothecaire Financieringen 2020 (pdf)",
+     "url": "https://www.nvb.nl/media/nvlpxvrg/gedragscode-hypothecaire-financieringen-2020.pdf"
+    },
+    {
+     "titel": "Trhk geconsolideerd 1-1-2026",
+     "url": "https://wetten.overheid.nl/BWBR0032503/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De 50%-grens is zelfregulering van banken (NVB-gedragscode), geen wettelijke of fiscale norm; met NHG geldt 50% alleen voor een bestaande eigenwoningschuld."
+  },
+  {
+   "id": "normen2027.woonquotes-financieringslastpercentages",
+   "onderwerp": "Woonquotes (financieringslastpercentages)",
+   "domein": "Hypotheek en leennormen",
+   "waarden": {
+    "2026": "Zie bijlage 1 Trhk 2026 (Stcrt. 2025, 36471)",
+    "2027": "Zie bijlage 1 Trhk 2027 (Stcrt. 2026, 38415)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2027 (Stcrt. 2026, 38415)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-38415.pdf"
+    },
+    {
+     "titel": "Wijzigingsregeling hypothecair krediet 2026 (Stcrt. 2025, 36471)",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-36471.pdf"
+    },
+    {
+     "titel": "Kamerbrief Leennormen hypothecair krediet 2027",
+     "url": "https://open.overheid.nl/documenten/6db9438f-0d08-44e8-9b1b-6853f8b9f8f0/file"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De woonquotes hangen af van toetsinkomen, toetsrente en AOW-status; voor 2027 liggen ze voor alle inkomens iets hoger dan in 2026."
+  },
+  {
+   "id": "normen2027.nhg-kostengrens-bestaande-of-nieuwbouwwoning",
+   "onderwerp": "NHG-kostengrens (bestaande of nieuwbouwwoning)",
+   "domein": "Nationale Hypotheek Garantie",
+   "waarden": {
+    "2026": "€ 470.000",
+    "2027": "€ 500.000"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "NHG Voorwaarden en normen 2026-1",
+     "url": "https://www.nhg.nl/media/gtaickpv/vn-nhg-2026.pdf"
+    },
+    {
+     "titel": "NHG Voorwaarden en normen 2027-1",
+     "url": "https://www.nhg.nl/media/niyjzin0/vn-nhg-2027.pdf"
+    },
+    {
+     "titel": "NHG – Belangrijkste wijzigingen 2027",
+     "url": "https://www.nhg.nl/nhg-actueel/de-belangrijkste-wijzigingen-voor-een-hypotheek-met-nhg-in-2027/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De NHG-grens geldt voor alle woningtypen; de V&N 2027 zijn gepubliceerd en gelden voor bindende aanbiedingen vanaf 1-1-2027."
+  },
+  {
+   "id": "normen2027.nhg-grens-met-energiebesparende-voorzieningen",
+   "onderwerp": "NHG-grens met energiebesparende voorzieningen",
+   "domein": "Nationale Hypotheek Garantie",
+   "waarden": {
+    "2026": "€ 498.200 (€ 470.000 + € 28.200)",
+    "2027": "€ 530.000 (€ 500.000 + € 30.000)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "NHG Voorwaarden en normen 2026-1",
+     "url": "https://www.nhg.nl/media/gtaickpv/vn-nhg-2026.pdf"
+    },
+    {
+     "titel": "NHG Voorwaarden en normen 2027-1",
+     "url": "https://www.nhg.nl/media/niyjzin0/vn-nhg-2027.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Ook nieuwbouw met label A++++ valt onder deze hogere grens."
+  },
+  {
+   "id": "normen2027.borgtochtprovisie",
+   "onderwerp": "Borgtochtprovisie",
+   "domein": "Nationale Hypotheek Garantie",
+   "waarden": {
+    "2026": "0,4% van de hoofdsom",
+    "2027": "0,4% van de hoofdsom"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "NHG Voorwaarden en normen 2026-1",
+     "url": "https://www.nhg.nl/media/gtaickpv/vn-nhg-2026.pdf"
+    },
+    {
+     "titel": "NHG Voorwaarden en normen 2027-1",
+     "url": "https://www.nhg.nl/media/niyjzin0/vn-nhg-2027.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Eenmalig over de lening (bij verhogen of oversluiten met NHG: over de verhoging)."
+  },
+  {
+   "id": "normen2027.standaard-verduurzamingsbedrag-bij-label-e-f-of-g-nhg",
+   "onderwerp": "Standaard verduurzamingsbedrag bij label E, F of G (NHG)",
+   "domein": "Nationale Hypotheek Garantie",
+   "waarden": {
+    "2026": "n.v.t.",
+    "2027": "€ 20.000 (minimaal, tenzij consument afziet via formulier; niet voor appartementsrecht)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "NHG Voorwaarden en normen 2027-1",
+     "url": "https://www.nhg.nl/media/niyjzin0/vn-nhg-2027.pdf"
+    },
+    {
+     "titel": "NHG – Belangrijkste wijzigingen 2027",
+     "url": "https://www.nhg.nl/nhg-actueel/de-belangrijkste-wijzigingen-voor-een-hypotheek-met-nhg-in-2027/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Nieuw per 2027: bij NHG-hypotheek voor een grondgebonden woning met label E/F/G wordt standaard € 20.000 voor energiebesparing meegefinancierd, binnen twee jaar te besteden."
+  },
+  {
+   "id": "normen2027.aflossingsvrij-deel-met-nhg",
+   "onderwerp": "Aflossingsvrij deel met NHG",
+   "domein": "Nationale Hypotheek Garantie",
+   "waarden": {
+    "2026": "max. 50% van de marktwaarde, alleen voor bestaande eigenwoningschuld",
+    "2027": "max. 50% van de marktwaarde, alleen voor bestaande eigenwoningschuld"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "NHG Voorwaarden en normen 2026-1",
+     "url": "https://www.nhg.nl/media/gtaickpv/vn-nhg-2026.pdf"
+    },
+    {
+     "titel": "NHG Voorwaarden en normen 2027-1",
+     "url": "https://www.nhg.nl/media/niyjzin0/vn-nhg-2027.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Nieuwe (niet-bestaande) eigenwoningschuld moet met NHG annuïtair of lineair worden afgelost."
+  },
+  {
+   "id": "normen2027.maximaal-aftrektarief-hypotheekrente",
+   "onderwerp": "Maximaal aftrektarief hypotheekrente",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "37,56%",
+    "2027": "38,02%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Tariefsaanpassing eigen woning",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/koopwoning/content/tariefsaanpassing-eigen-woning"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Gewijzigd voorstel Belastingplan 2027 (EK 37 022, A)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1280688.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Het aftrektarief is gelijk aan het tarief van de 2e schijf; 2027 volgt uit het voorgestelde tarief schijf 2."
+  },
+  {
+   "id": "normen2027.eigenwoningforfait-percentage-hoofdcategorie-woz-75-000-t-m-",
+   "onderwerp": "Eigenwoningforfait – percentage hoofdcategorie (WOZ > € 75.000 t/m villataksgrens)",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "0,35%",
+    "2027": "0,35%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Fisin 2026 hoofdstuk 10",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/eigen_woning_en_restschuld_vroegere"
+    },
+    {
+     "titel": "Wet IB 2001 art. 3.112 (geconsolideerd)",
+     "url": "https://wetten.overheid.nl/BWBR0011353/"
+    },
+    {
+     "titel": "Fiscale sleuteltabel 2027",
+     "url": "https://zoek.officielebekendmakingen.nl/blg-1271616.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Percentage is in het Belastingplan 2027 niet gewijzigd."
+  },
+  {
+   "id": "normen2027.eigenwoningforfait-villataksgrens",
+   "onderwerp": "Eigenwoningforfait – villataksgrens",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "€ 1.350.000",
+    "2027": "nog niet bekend"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Nog niet bekend",
+   "bronnen": [
+    {
+     "titel": "Wet IB 2001 art. 3.112 (geconsolideerd)",
+     "url": "https://wetten.overheid.nl/BWBR0011353/"
+    },
+    {
+     "titel": "Fiscale sleuteltabel 2027",
+     "url": "https://zoek.officielebekendmakingen.nl/blg-1271616.pdf"
+    },
+    {
+     "titel": "Gewijzigd voorstel Belastingplan 2027 (EK 37 022, A)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1280688.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De grens wordt per 1-1-2027 geïndexeerd; het definitieve bedrag is nog niet gepubliceerd."
+  },
+  {
+   "id": "normen2027.eigenwoningforfait-percentage-boven-villataksgrens",
+   "onderwerp": "Eigenwoningforfait – percentage boven villataksgrens",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "2,35% (+ vast bedrag € 4.725)",
+    "2027": "2,35% (vast bedrag nog niet bekend)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wet IB 2001 art. 3.112 (geconsolideerd)",
+     "url": "https://wetten.overheid.nl/BWBR0011353/"
+    },
+    {
+     "titel": "Fiscale sleuteltabel 2027",
+     "url": "https://zoek.officielebekendmakingen.nl/blg-1271616.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Boven de grens geldt een vast bedrag plus 2,35% van het meerdere."
+  },
+  {
+   "id": "normen2027.aftrek-wegens-geen-of-geringe-eigenwoningschuld-wet-hillen",
+   "onderwerp": "Aftrek wegens geen of geringe eigenwoningschuld (Wet Hillen)",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "71,867%",
+    "2027": "67,067% (berekend)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Fisin 2026 hoofdstuk 10",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/eigen_woning_en_restschuld_vroegere"
+    },
+    {
+     "titel": "Wet IB 2001 art. 3.123a en 10.6bis (geconsolideerd)",
+     "url": "https://wetten.overheid.nl/BWBR0011353/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De wet verlaagt het percentage elk jaar met 4,8%-punt; de ministeriële regeling voor 2027 is nog niet gezien."
+  },
+  {
+   "id": "normen2027.overdrachtsbelasting-eigen-woning-hoofdverblijf",
+   "onderwerp": "Overdrachtsbelasting – eigen woning (hoofdverblijf)",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "2%",
+    "2027": "2%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wet BRV art. 14 lid 3 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002740/"
+    },
+    {
+     "titel": "Wetsvoorstel Belastingplan 2027 (MvT § 5.12)",
+     "url": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/wetsvoorstel-belastingplan-2027/wetsvoorstel-belastingplan-2027.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Belastingplan 2027 laat dit tarief ongewijzigd."
+  },
+  {
+   "id": "normen2027.overdrachtsbelasting-overige-woningen-niet-hoofdverblijf",
+   "onderwerp": "Overdrachtsbelasting – overige woningen (niet-hoofdverblijf)",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "8%",
+    "2027": "7%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Wet BRV art. 14 lid 2 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002740/"
+    },
+    {
+     "titel": "Wetsvoorstel Belastingplan 2027 (MvT § 5.12)",
+     "url": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/wetsvoorstel-belastingplan-2027/wetsvoorstel-belastingplan-2027.pdf"
+    },
+    {
+     "titel": "Rijksoverheid – Vrijstelling overdrachtsbelasting",
+     "url": "https://www.rijksoverheid.nl/onderwerpen/huis-kopen/vraag-en-antwoord/vrijstelling-overdrachtsbelasting"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Verlaging van het algemeen woningtarief uit het Belastingplan 2027; Eerste Kamer moet nog stemmen."
+  },
+  {
+   "id": "normen2027.overdrachtsbelasting-niet-woningen-algemeen-tarief",
+   "onderwerp": "Overdrachtsbelasting – niet-woningen (algemeen tarief)",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "10,4%",
+    "2027": "10,4%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wet BRV art. 14 lid 1 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002740/"
+    },
+    {
+     "titel": "Fiscale sleuteltabel 2027",
+     "url": "https://zoek.officielebekendmakingen.nl/blg-1271616.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Geldt o.a. voor bedrijfspanden en grond; geen wijziging voorgesteld."
+  },
+  {
+   "id": "normen2027.startersvrijstelling-leeftijdsgrens",
+   "onderwerp": "Startersvrijstelling – leeftijdsgrens",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "18 t/m 34 jaar (jonger dan 35)",
+    "2027": "18 t/m 34 jaar (jonger dan 35)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wet BRV art. 15 lid 1 onderdeel p (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002740/"
+    },
+    {
+     "titel": "Belastingdienst – Startersvrijstelling",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/overdrachtsbelasting/startersvrijstelling"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Eenmalige vrijstelling voor een meerderjarige koper jonger dan 35 die er zelf gaat wonen."
+  },
+  {
+   "id": "normen2027.startersvrijstelling-woningwaardegrens",
+   "onderwerp": "Startersvrijstelling – woningwaardegrens",
+   "domein": "Eigen woning fiscaal",
+   "waarden": {
+    "2026": "€ 555.000",
+    "2027": "€ 615.000"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Staatscourant 2025, 40375 – Bijstellingsregeling indirecte belastingen 2026",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-40375.html"
+    },
+    {
+     "titel": "Wet BRV art. 15 lid 1 onderdeel p (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002740/"
+    },
+    {
+     "titel": "Belastingdienst – Startersvrijstelling",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/woning/overdrachtsbelasting/startersvrijstelling"
+    },
+    {
+     "titel": "Rijksoverheid – Vrijstelling overdrachtsbelasting",
+     "url": "https://www.rijksoverheid.nl/onderwerpen/huis-kopen/vraag-en-antwoord/vrijstelling-overdrachtsbelasting"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Vastgesteld in de Bijstellingsregeling indirecte belastingen en de Provinciewet 2026 (Stcrt. 2025, 40375); geldt met ingang van 1 januari 2027. De grens wordt jaarlijks geïndexeerd met de gemiddelde WOZ-waarde en een jaar vooraf bekendgemaakt."
+  },
+  {
+   "id": "normen2027.schijf-1-tarief-en-grens-onder-aow-leeftijd",
+   "onderwerp": "Schijf 1 – tarief en grens (onder AOW-leeftijd)",
+   "domein": "Box 1",
+   "waarden": {
+    "2026": "35,75% t/m € 38.883",
+    "2027": "35,84% t/m € 39.337"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 1",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Gewijzigd voorstel Belastingplan 2027 (EK 37 022, A)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1280688.pdf"
+    },
+    {
+     "titel": "Brief staatssecretaris aan EK 18-11-2026",
+     "url": "https://www.eerstekamer.nl/behandeling/20261118/brief_van_de_staatssecretaris_van/document3/f=/vn2ri3s85ht4.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Inclusief premies volksverzekeringen; 2027 incl. aangenomen amendementen nrs. 42 en 80 (−0,14 en −0,25%-punt)."
+  },
+  {
+   "id": "normen2027.schijf-2-tarief-en-grens-onder-aow-leeftijd",
+   "onderwerp": "Schijf 2 – tarief en grens (onder AOW-leeftijd)",
+   "domein": "Box 1",
+   "waarden": {
+    "2026": "37,56% (€ 38.883 – € 78.426)",
+    "2027": "38,02% (€ 39.337 – € 80.819)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 1",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Gewijzigd voorstel Belastingplan 2027 (EK 37 022, A)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1280688.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "2027 incl. amendement nr. 42 (−0,14%-punt) en volledige indexatie van de schijfgrenzen."
+  },
+  {
+   "id": "normen2027.schijf-3-tarief-onder-aow-leeftijd",
+   "onderwerp": "Schijf 3 – tarief (onder AOW-leeftijd)",
+   "domein": "Box 1",
+   "waarden": {
+    "2026": "49,50% (boven € 78.426)",
+    "2027": "49,50% (boven € 80.819)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 1",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven/box_1/box_1"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Gewijzigd voorstel Belastingplan 2027 (EK 37 022, A)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1280688.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Toptarief ongewijzigd; de grens schuift mee met de indexatie."
+  },
+  {
+   "id": "normen2027.algemene-heffingskorting-maximum-onder-aow-leeftijd",
+   "onderwerp": "Algemene heffingskorting – maximum (onder AOW-leeftijd)",
+   "domein": "Box 1",
+   "waarden": {
+    "2026": "€ 3.115",
+    "2027": "€ 3.164"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Tabel algemene heffingskorting 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/algemene_heffingskorting/tabel-algemene-heffingskorting-2026"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Afbouw 2027 met 6,340% boven € 30.910 verzamelinkomen tot nihil bij € 80.819."
+  },
+  {
+   "id": "normen2027.arbeidskorting-maximum-onder-aow-leeftijd",
+   "onderwerp": "Arbeidskorting – maximum (onder AOW-leeftijd)",
+   "domein": "Box 1",
+   "waarden": {
+    "2026": "€ 5.685",
+    "2027": "€ 5.791"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Tabel arbeidskorting 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/heffingskortingen/arbeidskorting/tabel-arbeidskorting-2026"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Brief staatssecretaris aan EK 18-11-2026",
+     "url": "https://www.eerstekamer.nl/behandeling/20261118/brief_van_de_staatssecretaris_van/document3/f=/vn2ri3s85ht4.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "2027 incl. amendement nr. 42 (verhoging knikpunten met € 17 i.p.v. € 133)."
+  },
+  {
+   "id": "normen2027.heffingsvrij-vermogen-per-persoon",
+   "onderwerp": "Heffingsvrij vermogen (per persoon)",
+   "domein": "Box 3",
+   "waarden": {
+    "2026": "€ 59.357 (partners € 118.714)",
+    "2027": "€ 60.280 (partners € 120.560)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 3-inkomen 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Kamerbrief Aanpassingen Belastingplan en box 3 (kst-1282082)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1282082.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De eerder voorgestelde verlaging van het heffingsvrij vermogen is geschrapt; 2027 is regulier geïndexeerd."
+  },
+  {
+   "id": "normen2027.schuldendrempel-per-persoon",
+   "onderwerp": "Schuldendrempel (per persoon)",
+   "domein": "Box 3",
+   "waarden": {
+    "2026": "€ 3.800 (partners € 7.600)",
+    "2027": "nog niet bekend"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Nog niet bekend",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 3-inkomen 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
+    },
+    {
+     "titel": "Wet IB 2001 art. 5.3 lid 3 f (geconsolideerd)",
+     "url": "https://wetten.overheid.nl/BWBR0011353/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Wordt per 1-1-2027 geïndexeerd; bedrag niet in een bron gevonden."
+  },
+  {
+   "id": "normen2027.forfaitair-rendement-banktegoeden",
+   "onderwerp": "Forfaitair rendement banktegoeden",
+   "domein": "Box 3",
+   "waarden": {
+    "2026": "1,28% (voorlopig)",
+    "2027": "1,27% (voorlopig)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 3-inkomen 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Definitief percentage wordt na afloop van het jaar vastgesteld."
+  },
+  {
+   "id": "normen2027.forfaitair-rendement-overige-bezittingen",
+   "onderwerp": "Forfaitair rendement overige bezittingen",
+   "domein": "Box 3",
+   "waarden": {
+    "2026": "6,00%",
+    "2027": "6,38% (voorlopig)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 3-inkomen 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Percentage 2026 staat vast; 2027 is door de Belastingdienst als voorlopig aangeduid."
+  },
+  {
+   "id": "normen2027.forfaitair-rendement-schulden",
+   "onderwerp": "Forfaitair rendement schulden",
+   "domein": "Box 3",
+   "waarden": {
+    "2026": "2,70% (voorlopig)",
+    "2027": "2,85% (voorlopig)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 3-inkomen 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Definitief percentage wordt na afloop van het jaar vastgesteld."
+  },
+  {
+   "id": "normen2027.tarief-box-3",
+   "onderwerp": "Tarief box 3",
+   "domein": "Box 3",
+   "waarden": {
+    "2026": "36%",
+    "2027": "36%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Belastingdienst – Box 3-inkomen 2026",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/berekening-box-3-inkomen-2026"
+    },
+    {
+     "titel": "Belastingdienst – Voorlopige aanslag 2027: tarieven",
+     "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/voorlopige-aanslag/content/voorlopige-aanslag-tarieven-en-heffingskortingen"
+    },
+    {
+     "titel": "Brief staatssecretaris aan EK 18-11-2026",
+     "url": "https://www.eerstekamer.nl/behandeling/20261118/brief_van_de_staatssecretaris_van/document3/f=/vn2ri3s85ht4.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Amendement nr. 80 introduceert pas per 2029 progressie (35,5% en 38,5% boven € 60.000 rendement)."
+  },
+  {
+   "id": "normen2027.schenkvrijstelling-ouder-kind-jaarlijks",
+   "onderwerp": "Schenkvrijstelling ouder-kind (jaarlijks)",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 6.908",
+    "2027": "€ 7.088"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 33 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 erf- en schenkbelasting (concept 8-10-2026)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Brief staatssecretaris aan EK 18-11-2026",
+     "url": "https://www.eerstekamer.nl/behandeling/20261118/brief_van_de_staatssecretaris_van/document3/f=/vn2ri3s85ht4.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "2027 is een conceptbedrag uit de jaarlijkse indexatie; een amendement om dit te verlagen naar € 2.841 staat niet in het overzicht van aangenomen amendementen."
+  },
+  {
+   "id": "normen2027.schenkvrijstelling-eenmalig-verhoogd-kind-18-40-jaar",
+   "onderwerp": "Schenkvrijstelling eenmalig verhoogd (kind 18–40 jaar)",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 33.129",
+    "2027": "€ 33.991"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 33 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Eenmalig in plaats van de jaarlijkse vrijstelling; ouders gelden samen als één schenker."
+  },
+  {
+   "id": "normen2027.schenkvrijstelling-eenmalig-verhoogd-studie-opleiding-kind-1",
+   "onderwerp": "Schenkvrijstelling eenmalig verhoogd studie/opleiding (kind 18–40 jaar)",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 69.009",
+    "2027": "€ 70.804"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 33 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Alleen voor aanzienlijk hogere dan gebruikelijke studiekosten."
+  },
+  {
+   "id": "normen2027.schenkvrijstelling-overige-verkrijgers",
+   "onderwerp": "Schenkvrijstelling overige verkrijgers",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 2.769",
+    "2027": "€ 2.841"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 33 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Geldt per verkrijger per jaar."
+  },
+  {
+   "id": "normen2027.erfbelasting-vrijstelling-partner",
+   "onderwerp": "Erfbelasting vrijstelling partner",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 828.035 (min. € 213.915 na pensioenimputatie)",
+    "2027": "€ 849.564 (min. € 219.477)"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 32 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Pensioenaanspraken verlagen de partnervrijstelling voor de helft."
+  },
+  {
+   "id": "normen2027.erfbelasting-vrijstelling-kind",
+   "onderwerp": "Erfbelasting vrijstelling kind",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 26.230",
+    "2027": "€ 26.912"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 32 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Kind met beperking: € 78.671 (2026) / € 80.717 (concept 2027)."
+  },
+  {
+   "id": "normen2027.erfbelasting-vrijstelling-kleinkind",
+   "onderwerp": "Erfbelasting vrijstelling kleinkind",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 26.230",
+    "2027": "€ 26.912"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 32 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Achterkleinkinderen vallen onder de vrijstelling voor overige verkrijgers."
+  },
+  {
+   "id": "normen2027.erfbelasting-vrijstelling-overige-verkrijgers",
+   "onderwerp": "Erfbelasting vrijstelling overige verkrijgers",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 2.769",
+    "2027": "€ 2.841"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 32 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Ouders hebben een eigen vrijstelling (€ 62.110 in 2026; concept 2027 € 63.725)."
+  },
+  {
+   "id": "normen2027.tarief-partner-en-kinderen-schijf-1-schijf-2",
+   "onderwerp": "Tarief partner en kinderen (schijf 1 / schijf 2)",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "10% / 20%",
+    "2027": "10% / 20%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 24 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Tarieven zelf wijzigen niet; alleen de schijfgrens hangt af van het Belastingplan."
+  },
+  {
+   "id": "normen2027.tarief-kleinkinderen-schijf-1-schijf-2",
+   "onderwerp": "Tarief kleinkinderen (schijf 1 / schijf 2)",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "18% / 36% (10%/20% + 80% opslag)",
+    "2027": "18% / 36%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 24 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Afstammelingen in de tweede of verdere graad betalen 80% extra."
+  },
+  {
+   "id": "normen2027.tarief-overige-verkrijgers-schijf-1-schijf-2",
+   "onderwerp": "Tarief overige verkrijgers (schijf 1 / schijf 2)",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "30% / 40%",
+    "2027": "30% / 40%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 24 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Belastingdienst – Tariefblad 2027 (concept)",
+     "url": "https://odb.belastingdienst.nl/wp-content/uploads/2026/10/Fiscale-jaargegevens-Erfbelasting-en-Schenkbelasting-2027_CONCEPT.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Geldt o.a. voor broers, zussen en niet-verwanten (anders dan partner)."
+  },
+  {
+   "id": "normen2027.schijfgrens-schenk-en-erfbelasting",
+   "onderwerp": "Schijfgrens schenk- en erfbelasting",
+   "domein": "Schenken en erven",
+   "waarden": {
+    "2026": "€ 158.669",
+    "2027": "€ 158.669"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Successiewet art. 24 (geconsolideerd 2026)",
+     "url": "https://wetten.overheid.nl/BWBR0002226/"
+    },
+    {
+     "titel": "Brief staatssecretaris aan EK 18-11-2026",
+     "url": "https://www.eerstekamer.nl/behandeling/20261118/brief_van_de_staatssecretaris_van/document3/f=/vn2ri3s85ht4.pdf"
+    },
+    {
+     "titel": "Gewijzigd voorstel Belastingplan 2027 (EK 37 022, A)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1280688.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Amendement nr. 80 bevriest de grens van 2027 t/m 2031; zonder Belastingplan zou indexatie volgen (concept tariefblad noemde € 162.795)."
+  },
+  {
+   "id": "normen2027.aow-leeftijd",
+   "onderwerp": "AOW-leeftijd",
+   "domein": "Pensioen en AOW",
+   "waarden": {
+    "2026": "67 jaar",
+    "2027": "67 jaar"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Rijksoverheid – AOW-leeftijd",
+     "url": "https://www.rijksoverheid.nl/onderwerpen/algemene-ouderdomswet-aow/aow-leeftijd"
+    },
+    {
+     "titel": "Algemene Ouderdomswet art. 7a",
+     "url": "https://wetten.overheid.nl/BWBR0002221/"
+    },
+    {
+     "titel": "Stcrt. 2026, 40730 – AOW-leeftijd 2032",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-40730.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "De AOW-leeftijd wordt vijf jaar vooruit vastgesteld. Vanaf 2028: 67 jaar en 3 maanden; ook voor 2032 vastgesteld op 67 jaar en 3 maanden."
+  },
+  {
+   "id": "normen2027.lijfrente-jaarruimte-percentage-premiegrondslag",
+   "onderwerp": "Lijfrente jaarruimte – percentage premiegrondslag",
+   "domein": "Pensioen en AOW",
+   "waarden": {
+    "2026": "30%",
+    "2027": "30%"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Wet IB 2001 art. 3.127 (geconsolideerd)",
+     "url": "https://wetten.overheid.nl/BWBR0011353/"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Op de jaarruimte gaat nog de pensioenopbouw (factor A) af; geen wijziging voorgesteld."
+  },
+  {
+   "id": "normen2027.lijfrente-maximale-premiegrondslag-aftoppingsgrens",
+   "onderwerp": "Lijfrente – maximale premiegrondslag (aftoppingsgrens)",
+   "domein": "Pensioen en AOW",
+   "waarden": {
+    "2026": "€ 137.800",
+    "2027": "€ 137.800"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Voorstel",
+   "bronnen": [
+    {
+     "titel": "Wet IB 2001 art. 3.127 lid 3 (geconsolideerd)",
+     "url": "https://wetten.overheid.nl/BWBR0011353/"
+    },
+    {
+     "titel": "Wetsvoorstel Belastingplan 2027 (MvT § 5.8)",
+     "url": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/wetsvoorstel-belastingplan-2027/wetsvoorstel-belastingplan-2027.pdf"
+    },
+    {
+     "titel": "Gewijzigd voorstel Belastingplan 2027 (EK 37 022, A)",
+     "url": "https://zoek.officielebekendmakingen.nl/kst-1280688.pdf"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Belastingplan 2027 bevriest de aftoppingsgrens t/m 2032."
+  },
+  {
+   "id": "normen2027.wtp-uiterste-transitiedatum",
+   "onderwerp": "Wtp – uiterste transitiedatum",
+   "domein": "Pensioen en AOW",
+   "waarden": {
+    "2026": "1 januari 2028",
+    "2027": "1 januari 2028"
+   },
+   "peildatum": "7 december 2026",
+   "status": "Vastgesteld",
+   "bronnen": [
+    {
+     "titel": "Rijksoverheid – Belangrijke periode voor pensioentransitie breekt aan (2-7-2026)",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/07/02/belangrijke-periode-voor-pensioentransitie-breekt-aan"
+    },
+    {
+     "titel": "Normen 2026 en 2027 (FINrecht.nl), stand 7 december 2026",
+     "url": "https://finrecht.nl/normen-2027.html"
+    }
+   ],
+   "toelichting": "Pensioenfondsen moeten uiterlijk op deze datum zijn overgestapt; volgens het kabinet is er geen aanleiding om dit te verschuiven."
   }
  ]
 }
