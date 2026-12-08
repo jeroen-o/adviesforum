@@ -18,6 +18,19 @@ test('regelgeving.json bevat de NHG-grens met bron en elke fiscale norm een cont
   for (const o of d.onderwerpen) { expect(o.status, o.id).toBeTruthy(); expect(o.bronnen || d.bronnengroepen[o.bronnengroep], o.id).toBeTruthy(); }
 });
 
+test('regelgeving.json bevat de normen 2026 en 2027 van FINrecht met status en bron', () => {
+  const d = require(path.join(ROOT, 'regelgeving.json'));
+  const n = d.onderwerpen.filter(o => o.id.startsWith('normen2027.'));
+  expect(n.length).toBeGreaterThanOrEqual(40);
+  for (const o of n) {
+    expect(['Vastgesteld', 'Voorstel', 'Nog niet bekend']).toContain(o.status);
+    expect(o.waarden).toHaveProperty('2027');
+    expect(o.bronnen.some(b => b.url === 'https://finrecht.nl/normen-2027.html'), o.id).toBe(true);
+  }
+  const nhg = n.find(o => o.id === 'normen2027.nhg-kostengrens-bestaande-of-nieuwbouwwoning');
+  expect(nhg.waarden['2027']).toBe('€ 500.000');
+});
+
 function vraag(berichten) {
   return new Promise((ok, fout) => {
     const p = spawn(process.execPath, ['mcp/adviesforum-regelgeving/server.js'], { cwd: ROOT, env: { ...process.env, ADVIESFORUM_REGELGEVING: path.join(ROOT, 'regelgeving.json') } });
