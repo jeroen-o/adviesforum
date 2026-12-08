@@ -38,12 +38,12 @@ test('artikel: statische pagina en forumweergave nodigen uit om te claimen', asy
   expect(fouten).toEqual([]);
 });
 
-test('woningdata-tools: tien tools met bronlink en kennisbankartikel of verwijzing naar Adviesforum', async ({ page }) => {
+test('woningdata-tools: elf tools met bronlink en kennisbankartikel of verwijzing naar Adviesforum', async ({ page }) => {
   const fouten = await volgFouten(page);
   await page.goto('/woningtools.html');
   const kaarten = page.locator('#tools article');
-  await expect(kaarten).toHaveCount(10);
-  for (const d of ['woningcijfer.nl', 'pandwise.nl', 'funderingscijfer.nl', 'klimaatcijfer.nl', 'hypotheekcijfer.nl', 'duurzaamheidsprofiel.nl', 'adviseurstools.nl', 'acception.nl', 'finrecht.nl', 'nvhp-syllabus.nl']) {
+  await expect(kaarten).toHaveCount(11);
+  for (const d of ['woningcijfer.nl', 'pandwise.nl', 'funderingscijfer.nl', 'klimaatcijfer.nl', 'hypotheekcijfer.nl', 'duurzaamheidsprofiel.nl', 'adviseurstools.nl', 'acception.nl', 'finrecht.nl', 'nvhp-syllabus.nl', 'hypothecairplanner.nl']) {
     await expect(page.locator(`#tools a[href*="${d}"]`)).toHaveAttribute('rel', 'noopener');
   }
   const links = await page.locator('#tools a[href^="kennisbank/"]').evaluateAll(l => l.map(a => a.getAttribute('href')));
