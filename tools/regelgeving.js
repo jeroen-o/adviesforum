@@ -90,6 +90,26 @@ for (const r of N27.normen) {
   });
 }
 
+// Belastingplan 2027 uit het overzicht van FINrecht.nl (data/belastingplan-2027.json): per maatregel de waarde voor 2027,
+// de status (Vastgesteld, Aangenomen TK, Voorstel, Nog niet definitief, Ongewijzigd) en de bronnen. Nog niet definitief tot
+// de Eerste Kamer heeft gestemd en de tekst in het Staatsblad staat.
+const BP27 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/belastingplan-2027.json'), 'utf8'));
+for (const r of BP27.maatregelen) {
+  let id = 'belastingplan2027.' + slug(r.onderwerp);
+  while (gezien.has(id)) id += '-2';
+  gezien.add(id);
+  onderwerpen.push({
+    id,
+    onderwerp: r.onderwerp,
+    domein: 'Belastingplan 2027: ' + r.groep,
+    waarden: { 2027: r['2027'] },
+    peildatum: BP27.stand,
+    status: r.status,
+    bronnen: [...r.bronnen, { titel: BP27.titel + ', stand ' + BP27.stand, url: BP27.bron }],
+    toelichting: [r.toelichting, BP27.let_op].filter(Boolean).join(' '),
+  });
+}
+
 const uit = {
   naam: 'Adviesforum regelgeving en normen',
   versie: 1,
