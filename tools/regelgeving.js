@@ -110,6 +110,25 @@ for (const r of BP27.maatregelen) {
   });
 }
 
+// Belastingplan 2026 uit het overzicht van FINrecht.nl (data/belastingplan-2026.json): de tabellen met tarieven en
+// parameters zoals op de site (kolommen en rijen, stand 16 december 2025). Wijzigingen per 2027 staan in het Belastingplan 2027.
+const BP26 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/belastingplan-2026.json'), 'utf8'));
+for (const tb of BP26.tabellen) {
+  let id = 'belastingplan2026.' + slug(tb.titel || tb.groep);
+  while (gezien.has(id)) id += '-2';
+  gezien.add(id);
+  onderwerpen.push({
+    id,
+    onderwerp: tb.titel || tb.groep,
+    domein: 'Belastingplan 2026: ' + tb.groep.replace(/^[\d.]+\s*/, ''),
+    waarden: { kolommen: tb.kolommen, rijen: tb.rijen },
+    peildatum: BP26.stand,
+    status: 'Vastgesteld (stand ' + BP26.stand + ')',
+    bronnen: [{ titel: BP26.titel + ', stand ' + BP26.stand, url: BP26.bron }],
+    toelichting: BP26.let_op,
+  });
+}
+
 const uit = {
   naam: 'Adviesforum regelgeving en normen',
   versie: 1,
