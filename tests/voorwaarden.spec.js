@@ -28,7 +28,7 @@ test.describe('voorwaardenvergelijker', () => {
   test.afterEach(() => { expect(fouten).toEqual([]); });
 
   test('matrix toont alle 25 bronverstrekkers, de aanvullingen en alle voorwaarden', async ({ page }) => {
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /^index, follow/); // bewust indexeerbaar sinds december 2026
     await expect(page.locator('#stempel')).toContainText('Indicatief · niet geverifieerd · peildatum oktober 2026');
     await expect(page.locator('.compliance')).toContainText('Bevat geen rentes of tarieven');
     await expect(page.locator('.compliance')).toContainText('4:19');
