@@ -190,6 +190,16 @@ test('zoeken in het forum vindt voorwaarden met link naar de cel', async ({ page
   await page.goto('/index.html#zoek=particuliere+erfpacht');
   await expect(page.locator('#zg-voorwaarden li a').first()).toHaveAttribute('href', /voorwaarden-vergelijker\.html#vergelijk=.+&k=erfp|productvoorwaarden\.html#p=/);
 });
+test('zoeken vindt wetten (FINrecht), Acception en Blinqx-support met externe links', async ({ page }) => {
+  await page.goto('/index.html#zoek=wet+op+het+financieel+toezicht');
+  await expect(page.locator('#zg-wetten li a').first()).toHaveAttribute('href', 'https://wetten.overheid.nl/BWBR0020368');
+  await page.goto('/index.html#zoek=fundering');
+  const a = page.locator('#zg-acception li a').first();
+  await expect(a).toHaveAttribute('href', /^https:\/\/acception\.nl\/fundering\//);
+  await expect(a).toHaveAttribute('target', '_blank');
+  await page.goto('/index.html#zoek=procesversneller');
+  await expect(page.locator('#zg-support li a').first()).toHaveAttribute('href', /^https:\/\/support-eblinqx-connect\.nl\//);
+});
 test('situatiecheck neemt passende aanbieders mee naar de vergelijker en adviesmotivatie vinkt voorwaarden aan', async ({ page }) => {
   await page.goto('/situatiecheck.html#s=perfp');
   await expect(page.locator('#btnMee')).toHaveAttribute('href', /^voorwaarden-vergelijker\.html#vergelijk=[a-z0-9,-]+&k=erfp$/);

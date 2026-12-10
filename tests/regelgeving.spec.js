@@ -54,6 +54,15 @@ test('regelgeving.json bevat de tabellen van het Belastingplan 2026 van FINrecht
   expect(box1.waarden.rijen[0]).toEqual(['Tarief box 1', '35,75%', '37,56%', '49,50%']);
 });
 
+test('regelgeving.json bevat de wettenlijst van FINrecht met link naar de wettekst', () => {
+  const d = require(path.join(ROOT, 'regelgeving.json'));
+  const w = d.onderwerpen.filter(o => o.id.startsWith('wet.'));
+  expect(w.length).toBeGreaterThanOrEqual(90);
+  for (const o of w) { expect(o.waarden.url, o.id).toMatch(/^https:\/\//); expect(o.bronnen[1].url).toBe('https://finrecht.nl/'); }
+  const wft = w.find(o => o.id === 'wet.bwbr0020368');
+  expect(wft.waarden).toEqual({ bwbr: 'BWBR0020368', url: 'https://wetten.overheid.nl/BWBR0020368' });
+});
+
 function vraag(berichten) {
   return new Promise((ok, fout) => {
     const p = spawn(process.execPath, ['mcp/adviesforum-regelgeving/server.js'], { cwd: ROOT, env: { ...process.env, ADVIESFORUM_REGELGEVING: path.join(ROOT, 'regelgeving.json') } });

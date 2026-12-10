@@ -3,7 +3,8 @@
  * Bouwt regelgeving.json: wet- en regelgeving en normen als gestructureerde data, voor programmeurs en AI-tools
  * (zie mcp/adviesforum-regelgeving en docs/mcp-regelgeving.md). Dit bestand is dezelfde data als op de site, niet een tweede bron:
  *   - fiscale en sociale normen: js/rekentools/normen.js (met bron en controlestatus per onderwerp);
- *   - NHG-grenzen 2026: Voorwaarden & Normen NHG 2026, onderdeel C.2 (zie nhg-check.html en documenten/).
+ *   - NHG-grenzen 2026: Voorwaarden & Normen NHG 2026, onderdeel C.2 (zie nhg-check.html en documenten/);
+ *   - de wettenlijst van FINrecht.nl (data/finrecht-wetten.json), ook als zoekbron data/wetten-zoek.js.
  * Elk onderwerp heeft een id, waarden, peildatum, controlestatus en bronnen. Geen advies; controleer altijd de bron.
  *
  *   node tools/regelgeving.js           schrijft regelgeving.json
@@ -129,6 +130,32 @@ for (const tb of BP26.tabellen) {
   });
 }
 
+// Wettenlijst van FINrecht.nl (data/finrecht-wetten.json): naam, BWBR-code en link naar de wettekst, per rubriek.
+const WET = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/finrecht-wetten.json'), 'utf8'));
+const WET_ZOEK = [];
+for (const w of WET.wetten) {
+  let id = 'wet.' + (w.code ? w.code.toLowerCase() : slug(w.naam));
+  while (gezien.has(id)) id += '-2';
+  gezien.add(id);
+  const bronnen = [{ titel: w.code ? 'wetten.overheid.nl (' + w.code + ')' : w.url.replace(/^https?:\/\/(www\.)?/, '').split('/')[0], url: w.url },
+    { titel: WET.titel + ', stand ' + WET.stand, url: WET.bron }];
+  onderwerpen.push({
+    id,
+    onderwerp: w.naam,
+    domein: 'Wetten: ' + w.groep,
+    waarden: w.code ? { bwbr: w.code, url: w.url } : { url: w.url },
+    peildatum: WET.stand,
+    status: 'Verwijzing',
+    bronnen,
+    toelichting: 'Verwijzing naar de geldende tekst; lees altijd de actuele versie bij de bron. Wettenlijst volgens ' + WET.titel + '.',
+  });
+  WET_ZOEK.push([w.groep, w.naam, w.code || '', w.url]);
+}
+const WET_JS = '/* Wettenlijst voor de zoeker, gegenereerd door tools/regelgeving.js uit data/finrecht-wetten.json. Niet met de hand wijzigen.\n' +
+  ' * Formaat per regel: [rubriek, naam, BWBR-code, url]. Bron: ' + WET.bron + ' (stand ' + WET.stand + '). */\n' +
+  'window.WETTEN_ZOEK=[\n' + WET_ZOEK.map(r => JSON.stringify(r)).join(',\n') + '\n];\n';
+const WET_UIT = path.join(ROOT, 'data/wetten-zoek.js');
+
 const uit = {
   naam: 'Adviesforum regelgeving en normen',
   versie: 1,
@@ -144,8 +171,10 @@ const tekst = JSON.stringify(uit, null, 1) + '\n';
 if (process.argv.includes('--check')) {
   const huidig = fs.existsSync(UIT) ? fs.readFileSync(UIT, 'utf8') : '';
   if (huidig !== tekst) { console.error('regelgeving.json is niet actueel. Draai: npm run bijwerken'); process.exit(1); }
+  if ((fs.existsSync(WET_UIT) ? fs.readFileSync(WET_UIT, 'utf8') : '') !== WET_JS) { console.error('data/wetten-zoek.js is niet actueel. Draai: npm run bijwerken'); process.exit(1); }
   console.log(`regelgeving.json is actueel (${onderwerpen.length} onderwerpen)`);
 } else {
   fs.writeFileSync(UIT, tekst);
+  fs.writeFileSync(WET_UIT, WET_JS);
   console.log(`Geschreven: regelgeving.json (${onderwerpen.length} onderwerpen)`);
 }
