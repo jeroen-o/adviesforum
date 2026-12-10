@@ -32,3 +32,14 @@ test('het forum laadt de supportartikelen op de achtergrond', async ({ page }) =
   await page.goto('/index.html');
   await page.waitForFunction(() => (window.SUPPORT_EBLINQX || []).length > 2000, null, { timeout: 20000 });
 });
+
+test('het automatische antwoord gebruikt ook de pagina van Acception', async ({ page }) => {
+  await page.goto('/index.html');
+  await page.waitForFunction(() => (window.ACCEPTION || []).length > 1500, null, { timeout: 20000 });
+  const hits = await page.evaluate(() => {
+    const v = { id: 'x-test', titel: 'Funderingsrisico houten palen bij ABN AMRO', body: 'Welke eisen stelt ABN AMRO bij funderingsrisico en houten palen voor de bouwkundige keuring?', tags: ['fundering'], datum: '2026-12-10', antwoorden: [] };
+    autoAnswer(v, true);
+    return v.auto.hits.map(h => h.url || '');
+  });
+  expect(hits.some(u => u.startsWith('https://acception.nl/fundering/'))).toBe(true);
+});

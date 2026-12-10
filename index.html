@@ -606,6 +606,7 @@ const KB_DEMO={k1:{views:188,nuttig:{u1:1,u2:1,u3:1,u4:1,u5:1,u7:1}},k2:{views:4
 const KENNIS_BESTANDEN=[
  'data/rekentools-index.js',
  'data/support-eblinqx.js',
+ 'data/acception.js',
  'data/kennisbank.js',
  'data/kennisbank-planning.js',
  'data/kennisbank-geldverstrekkers.js',
@@ -1244,6 +1245,11 @@ function autoAnswer(v,force,live){
   for(const h of SUPPORT){const s=scoreMatch(q,h.titel+' '+h.kw,h.sam);if(s>=MIN_SCORE)hits.push({type:'support',url:h.url,bron:h.bron,titel:h.titel,snippet:h.sam,score:s});}
   /* Supportartikelen van Blinqx (support-eblinqx-connect.nl): alleen titel, korte beschrijving en link */
   const SB=window.SUPPORT_EBLINQX_BASIS||'';for(const [prod,titel,pad,sam] of (window.SUPPORT_EBLINQX||[])){const s=scoreMatch(q,titel,sam);if(s>=MIN_SCORE)hits.push({type:'support',url:SB+pad,bron:'Support Blinqx: '+prod,titel,snippet:sam,score:s-0.1});}
+  /* Pagina's van Acception (acception.nl): voorwaarden per onderwerp en geldverstrekker, met bron op Acception zelf. Alleen titel, beschrijving en link;
+   * afgeschermde pagina's per geldverstrekker (zonder inhoud) en de homepage tellen niet mee. Hoogstens 2 Acception-treffers. */
+  const AB=window.ACCEPTION_BASIS||'https://acception.nl/';const acc=[];
+  for(const [rub,titel,pad,sam] of (window.ACCEPTION||[])){if(!pad||rub==='Geldverstrekker')continue;const s=scoreMatch(q,titel,sam);if(s>=MIN_SCORE)acc.push({type:'support',url:AB+pad,bron:'Acception: '+rub,titel,snippet:sam,score:s-0.1});}
+  acc.sort((a,b)=>b.score-a.score);hits.push(...acc.slice(0,2));
   hits.sort((a,b)=>b.score-a.score);
   /* maximaal 2 FAQ-treffers; de best passende rekenhulp krijgt altijd een plek */
   const gekozen=[];let nFaq=0;const hulp=hits.find(h=>h.type==='hulp');
