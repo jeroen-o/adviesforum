@@ -507,7 +507,7 @@ footer a{display:inline-block;padding:4px 0}
       <span class="brand-sep"></span>
       <span class="brand-name">Adviesforum</span>
     </button>
-    <div class="search" role="search"><input id="search" type="search" placeholder="Zoek in forum, kennisbank, FAQ, rekentools en aanbieders" aria-label="Zoek in forum, kennisbank, FAQ, rekentools en aanbieders"><span id="zoek-status" class="sr-only" role="status" aria-live="polite"></span></div>
+    <div class="search" role="search"><input id="search" type="search" placeholder="Zoek in forum, kennisbank, FAQ, wetten, Acception en aanbieders" aria-label="Zoek in forum, kennisbank, FAQ, wetten, Acception en aanbieders"><span id="zoek-status" class="sr-only" role="status" aria-live="polite"></span></div>
     <div class="who" id="who"></div>
     <button class="btn btn-black" data-act="nieuw">Vraag stellen →</button>
   </div>
@@ -1082,10 +1082,10 @@ function zoekTellers(){const r=zoekResultaten(),t={};for(const [g] of ZOEK_GROEP
  * aanbiederwegwijzer (data/partijen.js) worden pas bij de eerste zoekopdracht geladen, net als de FAQ.
  * Die bestanden zetten alleen window.AANBIEDERS / window.PARTIJEN; een script dat al op de pagina staat
  * wordt niet nog eens toegevoegd. */
-const ZOEK_GROEPEN=[['forum','Forum'],['kennisbank','Kennisbank'],['faq','FAQ'],['begrippen','Begrippen'],['rekentools','Rekentools'],['hulpmiddelen','Hulpmiddelen'],['aanbieders','Aanbieders'],['partijen','Partijen'],['voorwaarden','Voorwaarden']];
+const ZOEK_GROEPEN=[['forum','Forum'],['kennisbank','Kennisbank'],['faq','FAQ'],['begrippen','Begrippen'],['rekentools','Rekentools'],['hulpmiddelen','Hulpmiddelen'],['aanbieders','Aanbieders'],['partijen','Partijen'],['voorwaarden','Voorwaarden'],['wetten','Wetten'],['acception','Acception'],['support','Blinqx-support']];
 const ZOEK_TABS=['forum','kennisbank','faq','begrippen'];
 const ZOEK_MAX=5;
-const EXTRA_SCRIPTS={aanbieders:{src:'data/aanbieders.js',glob:'AANBIEDERS'},partijen:{src:'data/partijen.js',glob:'PARTIJEN'},voorwaarden:{src:'data/voorwaarden-zoek.js',glob:'VOORWAARDEN_ZOEK'}};
+const EXTRA_SCRIPTS={aanbieders:{src:'data/aanbieders.js',glob:'AANBIEDERS'},partijen:{src:'data/partijen.js',glob:'PARTIJEN'},voorwaarden:{src:'data/voorwaarden-zoek.js',glob:'VOORWAARDEN_ZOEK'},wetten:{src:'data/wetten-zoek.js',glob:'WETTEN_ZOEK'},acception:{src:'data/acception.js',glob:'ACCEPTION'},support:{src:'data/support-eblinqx.js',glob:'SUPPORT_EBLINQX'}};
 const EXTRA={},EXTRA_BELOFTE={};
 function laadExtra(){return Promise.all(Object.keys(EXTRA_SCRIPTS).map(naam=>{
   const {src,glob}=EXTRA_SCRIPTS[naam];
@@ -1111,6 +1111,9 @@ const vwHref=r=>r[0]==='hyp'?'voorwaarden-vergelijker.html#vergelijk='+r[2]+'&k=
 const PARTIJ_TYPE={bank:'Bank',geldverstrekker:'Geldverstrekker',verzekeraar:'Verzekeraar',kredietverstrekker:'Kredietverstrekker',pensioenverzekeraar:'Pensioenverzekeraar',pensioenfonds:'Pensioenfonds',beleggingsinstelling:'Beleggingsinstelling',ppi:'PPI'};
 Object.assign(HAY_F,{
  voorwaarde:r=>[r[1],VW_PRODUCT[r[0]]||r[0],r[4],r[5]].join(' '),
+ wet:r=>[r[0],r[1],r[2]].join(' '),
+ acception:r=>[r[0],r[1],r[3]].join(' '),
+ support:r=>[r[0],r[1],r[3]].join(' '),
  rekentool:r=>[r.naam,r.tekst,r.kw,r.groep].join(' '),
  aanbieder:a=>[a.naam,a.type,a.omschrijving,(a.documenten||[]).map(d=>d.titel).join(' '),(a.richtlijnen||[]).map(r=>r.titel).join(' ')].join(' '),
  aanbNieuws:n=>[n._a.naam,n.titel].join(' '),
@@ -1121,7 +1124,7 @@ const kort=(s,n)=>{s=String(s||'').replace(/\s+/g,' ').trim();return s.length>n?
 function opNaam(lijst,naam,z){const q=zoekNorm(S.q);const sc=o=>{const n=zoekNorm(naam(o));return n===q?0:zoekPast(z,' '+n+' ')?1:2;};return lijst.map((o,i)=>[sc(o),i,o]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>x[2]);}
 let ZOEK_RES=null;
 function zoekResultaten(){
-  const sleutel=[S.q,S.sort,VRAGEN.length,ARTIKELEN.length,KENNIS_GELADEN,FAQ_GELADEN,!!EXTRA.aanbieders,!!EXTRA.partijen,!!EXTRA.voorwaarden].join('|');
+  const sleutel=[S.q,S.sort,VRAGEN.length,ARTIKELEN.length,KENNIS_GELADEN,FAQ_GELADEN,!!EXTRA.aanbieders,!!EXTRA.partijen,!!EXTRA.voorwaarden,!!EXTRA.wetten,!!EXTRA.acception,!!EXTRA.support].join('|');
   if(ZOEK_RES&&ZOEK_RES.k===sleutel)return ZOEK_RES.r;
   const z=zoekQuery(S.q),r={};
   r.forum=VRAGEN.filter(v=>zoekt('forum',v)).sort((a,b)=>{
@@ -1141,10 +1144,13 @@ function zoekResultaten(){
     r.aanbieders=uit;}else r.aanbieders=null;
   r.partijen=EXTRA.partijen?opNaam(EXTRA.partijen.filter(p=>zoekt('partij',p)),p=>p.naam,z||[]):null;
   r.voorwaarden=EXTRA.voorwaarden?opNaam(EXTRA.voorwaarden.filter(v=>zoekt('voorwaarde',v)),v=>v[1]+' '+v[4],z||[]):null;
+  r.wetten=EXTRA.wetten?opNaam(EXTRA.wetten.filter(w=>zoekt('wet',w)),w=>w[1],z||[]):null;
+  r.acception=EXTRA.acception?opNaam(EXTRA.acception.filter(a=>zoekt('acception',a)),a=>a[1],z||[]).sort((a,b)=>(a[2].split('/').length)-(b[2].split('/').length)):null;
+  r.support=EXTRA.support?opNaam(EXTRA.support.filter(a=>zoekt('support',a)),a=>a[1],z||[]):null;
   ZOEK_RES={k:sleutel,r};return r;}
 /* Eén resultaatregel per bron */
 function zoekItem(g,o){
-  const li=(titel,href,sub,chips='')=>`<li><a href="${esc(href)}">${esc(titel)}</a>${chips}${sub?`<span class="zg-sub">${esc(sub)}</span>`:''}</li>`;
+  const li=(titel,href,sub,chips='',ext)=>`<li><a href="${esc(href)}"${ext?' target="_blank" rel="noopener"':''}>${esc(titel)}</a>${chips}${sub?`<span class="zg-sub">${esc(sub)}</span>`:''}</li>`;
   const chip=t=>` <span class="chip">${esc(t)}</span>`;
   switch(g){
     case 'forum':{const st=vraagStatus(o);return `<div class="q" data-act="open-vraag" data-id="${o.id}" role="link" tabindex="0"><h3>${esc(o.titel)}</h3><span class="status s-${st}">${statusTxt[st]}</span><div class="ex">${o.voorbeeld?'<span class="chip" style="margin-right:6px">Voorbeeld</span>':''}${esc(o.body)}</div></div>`;}
@@ -1159,6 +1165,9 @@ function zoekItem(g,o){
       const d=(a.documenten||[]).find(x=>past(x.titel)),rl=(a.richtlijnen||[]).find(x=>past(x.titel));
       return li(a.naam,'aanbieders.html#aanbieder-'+a.id,d?'Document: '+d.titel:rl?'Richtlijn: '+rl.titel:kort(a.omschrijving,150),chip(AANB_TYPE[a.type]||a.type)+demo);}
     case 'partijen':return li(o.naam,'partijen.html#partij-'+partijSlug(o),(o.producten||[]).join(', '),chip(PARTIJ_TYPE[o.type]||o.type));
+    case 'wetten':return li(o[1],o[3],o[2]?o[2]+' · wetten.overheid.nl':o[3].replace(/^https?:\/\/(www\.)?/,'').split('/')[0],chip(o[0]),1);
+    case 'acception':return li(o[1],(window.ACCEPTION_BASIS||'https://acception.nl/')+o[2],kort(o[3],160),chip(o[0]),1);
+    case 'support':return li(o[1],(window.SUPPORT_EBLINQX_BASIS||'')+o[2],kort(o[3],160),chip(o[0]),1);
     case 'voorwaarden':return li(o[1]+' – '+o[4],vwHref(o),kort(o[5],170),chip(VW_PRODUCT[o[0]]||o[0])+(o[6]?chip('✓ eigen bron'):chip('nog niet geverifieerd')));
   }
   return '';}
