@@ -43,3 +43,12 @@ test('het automatische antwoord gebruikt ook de pagina van Acception', async ({ 
   });
   expect(hits.some(u => u.startsWith('https://acception.nl/fundering/'))).toBe(true);
 });
+
+test('hulppaneel toont pagina van Acception bij een voorwaardenvraag', async ({ page }) => {
+  await page.goto('/hulp.html');
+  await page.fill('#vraag', 'Wat eisen geldverstrekkers bij funderingsrisico en houten palen?');
+  await page.getByRole('button', { name: 'Zoek een antwoord' }).click();
+  const blok = page.locator('#kb-antwoord');
+  await expect(blok).toContainText('Uit Acception', { timeout: 20000 });
+  await expect(blok.locator('.bron-acc a[href^="https://acception.nl/fundering"]').first()).toBeVisible();
+});

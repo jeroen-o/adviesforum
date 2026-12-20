@@ -134,6 +134,14 @@
       var SB = window.SUPPORT_EBLINQX_BASIS || '', sup = null, ss = 0;
       (window.SUPPORT_EBLINQX || []).forEach(function (r) { var s = score(q, r[1], r[3]); if (s > ss) { ss = s; sup = r; } });
       if (sup && ss >= 1.5) kbHtml += '<div class="bron-sup klein" style="margin-top:12px;padding-top:10px;border-top:1px solid var(--lijn)"><b>Uit de supportsite van Blinqx (' + esc(sup[0]) + '):</b> <a href="' + esc(SB + sup[2]) + '" target="_blank" rel="noopener">' + esc(sup[1]) + '</a>' + (sup[3] ? '<br><span class="klein">' + esc(sup[3]) + '</span>' : '') + '</div>';
+      /* Acception (acception.nl): de twee best passende pagina's met voorwaarden per onderwerp of geldverstrekker. Afgeschermde
+       * pagina's per geldverstrekker en de homepage tellen niet mee; de inhoud en de bronnen staan op Acception zelf. */
+      var AB = window.ACCEPTION_BASIS || 'https://acception.nl/', acc = [];
+      (window.ACCEPTION || []).forEach(function (r) { if (!r[2] || r[0] === 'Geldverstrekker') return; var s = score(q, r[1], r[3]); if (s >= 1.5) acc.push([s, r]); });
+      acc.sort(function (a, b) { return b[0] - a[0]; });
+      if (acc.length) kbHtml += '<div class="bron-acc klein" style="margin-top:12px;padding-top:10px;border-top:1px solid var(--lijn)"><b>Uit Acception (voorwaarden per geldverstrekker, met bron):</b><ul style="margin:6px 0 0;padding-left:18px">' +
+        acc.slice(0, 2).map(function (x) { var r = x[1]; return '<li><a href="' + esc(AB + r[2]) + '" target="_blank" rel="noopener">' + esc(r[1]) + '</a>' + (r[3] ? '<br><span class="klein">' + esc(r[3]) + '</span>' : '') + '</li>'; }).join('') +
+        '</ul><span class="klein">Controleer altijd de actuele acceptatiegids van de geldverstrekker.</span></div>';
       $('kb-antwoord').innerHTML = kbHtml;
       var gelijk = opgelost.length ? opgelost : forum;
       $('vergelijk').innerHTML = lijstVragen(gelijk.filter(function (h) { return !voorstel || h.v.id !== voorstel.v.id; }), 4) || '<li class="klein">Geen vergelijkbare vragen gevonden.</li>';
