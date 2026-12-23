@@ -200,6 +200,12 @@ test('zoeken vindt wetten (FINrecht), Acception en Blinqx-support met externe li
   await page.goto('/index.html#zoek=procesversneller');
   await expect(page.locator('#zg-support li a').first()).toHaveAttribute('href', /^https:\/\/support-eblinqx-connect\.nl\//);
 });
+test('zoeken vindt Familiehypotheekmanager.nl als externe tool', async ({ page }) => {
+  await page.goto('/index.html#zoek=familiehypotheekmanager');
+  const a = page.locator('#zg-hulpmiddelen li a[href^="https://familiehypotheekmanager.nl/"]').first();
+  await expect(a).toBeVisible();
+  await expect(a).toHaveAttribute('target', '_blank');
+});
 test('situatiecheck neemt passende aanbieders mee naar de vergelijker en adviesmotivatie vinkt voorwaarden aan', async ({ page }) => {
   await page.goto('/situatiecheck.html#s=perfp');
   await expect(page.locator('#btnMee')).toHaveAttribute('href', /^voorwaarden-vergelijker\.html#vergelijk=[a-z0-9,-]+&k=erfp$/);
