@@ -221,3 +221,9 @@ test('handleiding heeft het hoofdstuk Voorwaarden vergelijken', async ({ page })
   await page.goto('/index.html#handleiding');
   await expect(page.locator('#h-voorwaarden')).toContainText('Voorwaarden vergelijken');
 });
+test('begrippenlijst bevat het Consumptief besteedbaar inkomen (CBI) en de zoeker vindt het', async ({ page }) => {
+  const html = require('fs').readFileSync(require('path').join(__dirname, '..', 'begrippen', 'index.html'), 'utf8');
+  expect(html).toContain('Consumptief besteedbaar inkomen (CBI)');
+  await page.goto('/index.html#zoek=cbi');
+  await expect(page.locator('#zg-begrippen')).toContainText('Consumptief besteedbaar inkomen (CBI)');
+});
