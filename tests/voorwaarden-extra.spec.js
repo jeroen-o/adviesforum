@@ -206,6 +206,10 @@ test('zoeken vindt Familiehypotheekmanager.nl als externe tool', async ({ page }
   await expect(a).toBeVisible();
   await expect(a).toHaveAttribute('target', '_blank');
 });
+test('zoeken vindt het Consumptief Besteedbaar Inkomen als externe tool', async ({ page }) => {
+  await page.goto('/index.html#zoek=consumptief+besteedbaar+inkomen');
+  await expect(page.locator('#zg-hulpmiddelen li a[href="https://consumptief-besteedbaar-inkomen.nl/"]').first()).toBeVisible();
+});
 test('situatiecheck neemt passende aanbieders mee naar de vergelijker en adviesmotivatie vinkt voorwaarden aan', async ({ page }) => {
   await page.goto('/situatiecheck.html#s=perfp');
   await expect(page.locator('#btnMee')).toHaveAttribute('href', /^voorwaarden-vergelijker\.html#vergelijk=[a-z0-9,-]+&k=erfp$/);
