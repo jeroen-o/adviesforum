@@ -43,7 +43,8 @@ for (const naam of Object.keys(CONTROLE).sort((a, b) => a.localeCompare(b, 'nl')
 }
 uit.sort((a, b) => b.aantal - a.aantal || a.naam.localeCompare(b.naam, 'nl'));
 
-if (process.argv.includes('--json')) { console.log(JSON.stringify({ peildatum: nu.toISOString().slice(0, 10), geldverstrekkers: uit }, null, 1)); process.exit(0); }
+// Geen process.exit() na het schrijven: bij een grote uitvoer naar een pipe kapt dat de JSON af voordat stdout is geleegd.
+if (process.argv.includes('--json')) { process.stdout.write(JSON.stringify({ peildatum: nu.toISOString().slice(0, 10), geldverstrekkers: uit }, null, 1) + '\n'); return; }
 const totaal = uit.reduce((s, x) => s + x.aantal, 0);
 console.log('Bronnen ouder dan 6 maanden: ' + totaal + ' voorwaarden bij ' + uit.length + ' geldverstrekkers (peildatum ' + nu.toISOString().slice(0, 10) + ').');
 uit.forEach(x => {

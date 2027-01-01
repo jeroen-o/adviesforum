@@ -118,3 +118,12 @@ test('rekentools: deeplink vult invoer uit de hash en werkt de hash bij', async 
   await expect(page.locator('#v-h')).toHaveValue('400.000');
   expect(fouten).toEqual([]);
 });
+test('rekentools: CBI direct en uit saldi', async ({ page }) => {
+  await page.goto('/rekentools.html#cbi');
+  await expect(page.locator('.paneel-kop h2')).toHaveText('Consumptief besteedbaar inkomen (CBI)');
+  await expect(page.locator('#hoofduitkomst')).toHaveText('€ 3.800,00');
+  // 36 maanden: (34.400 − 20.000 − 1.000 eenmalig − 400 rendement − 1.000 reserve) / 36 = 333,33 → CBI 3.866,67
+  await page.goto('/rekentools.html#cbi?netto=4200&wijze=saldo&begin=20000&eind=34400&eenmalig=1000&rendement=400&reserve=1000&mnd=36');
+  await expect(page.locator('#hoofduitkomst')).toHaveText('€ 3.866,67');
+  await expect(page.locator('#v-inleg')).toBeHidden();
+});

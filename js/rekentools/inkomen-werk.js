@@ -693,4 +693,50 @@
     uitleg: 'Gemist loon = jaarloon / 52 × weken. UWV-uitkering = ' + N.verlofUitkeringPct + '% van het (gemaximeerde) jaarloon / 52 × weken. Netto verlies = verschil in netto jaarinkomen met en zonder verlof.',
     letop: NIET_GEVERIFIEERD + ' Het verlof moet binnen zes maanden na de geboorte worden opgenomen, na het (doorbetaalde) geboorteverlof van één week. Gevolgen voor pensioenopbouw en toeslagen zijn niet meegenomen.'
   });
+  /* Consumptief besteedbaar inkomen (CBI): werkdefinitie van consumptief-besteedbaar-inkomen.nl, geen wettelijke norm. */
+  RT.add({
+    id: 'cbi', groep: 'inkomen-werk', naam: 'Consumptief besteedbaar inkomen (CBI)',
+    intro: 'Welk deel van het netto inkomen besteedt het huishouden werkelijk? Netto maandinkomen min de structurele spaarinleg voor buffer- of vermogensopbouw.',
+    kw: 'cbi consumptief besteedbaar inkomen spaarcapaciteit spaarinleg spaarquote bestedingsruimte buffer vermogensopbouw explain maandlast haalbaarheid',
+    velden: [
+      { k: 'netto', l: 'Netto maandinkomen van het huishouden', s: 'bedrag', std: 4200 },
+      { k: 'wijze', l: 'Spaarinleg', s: 'keuze', breed: true, std: 'direct', opties: [
+        ['direct', 'Ik vul de gemiddelde structurele spaarinleg per maand in'],
+        ['saldo', 'Bereken de spaarinleg uit de saldi over een periode']] },
+      { k: 'inleg', l: 'Structurele spaarinleg per maand', s: 'bedrag', std: 400, als: v => v.wijze === 'direct' },
+      { k: 'begin', l: 'Saldo spaar- en beleggingsrekeningen aan het begin', s: 'bedrag', std: 20000, als: v => v.wijze === 'saldo' },
+      { k: 'eind', l: 'Saldo aan het eind van de periode', s: 'bedrag', std: 34400, als: v => v.wijze === 'saldo' },
+      { k: 'eenmalig', l: 'Eenmalige stortingen (schenking, erfenis, bonus)', s: 'bedrag', std: 0, als: v => v.wijze === 'saldo', opt: true },
+      { k: 'rendement', l: 'Rente en koerswinst in de periode', s: 'bedrag', std: 0, als: v => v.wijze === 'saldo', opt: true },
+      { k: 'reserve', l: 'Waarvan gereserveerd voor een consumptief doel (auto, vakantie, verbouwing)', s: 'bedrag', std: 0, als: v => v.wijze === 'saldo', opt: true },
+      { k: 'mnd', l: 'Lengte van de periode', s: 'num', na: 'mnd', std: 36, als: v => v.wijze === 'saldo' }
+    ],
+    bereken(v) {
+      if (!(v.netto > 0)) return { fout: 'Vul een netto maandinkomen groter dan nul in.' };
+      const signalen = [];
+      let inleg = v.inleg;
+      const rijen = [['Netto maandinkomen', fmt.euro(v.netto)]];
+      if (v.wijze === 'saldo') {
+        if (!(v.mnd > 0)) return { fout: 'Vul een periode van minimaal één maand in.' };
+        const toename = v.eind - v.begin;
+        inleg = (toename - v.eenmalig - v.rendement - v.reserve) / v.mnd;
+        rijen.push(['Saldotoename over ' + fmt.getal(v.mnd) + ' maanden', fmt.euro(toename)]);
+        if (v.eenmalig || v.rendement || v.reserve) rijen.push(['Min eenmalige stortingen, rendement en consumptieve reserve', fmt.euro(-(v.eenmalig + v.rendement + v.reserve))]);
+        if (v.mnd < 12) signalen.push('De periode is korter dan twaalf maanden. Neem bij voorkeur drie tot vijf jaar, zodat incidentele mee- en tegenvallers uitmiddelen.');
+      }
+      if (inleg < 0) {
+        signalen.push('Het huishouden spaart per saldo niet maar teert in. Het CBI is dan gelijk aan het netto inkomen; de uitgaven liggen hoger dan het inkomen.');
+        inleg = 0;
+      }
+      if (inleg > v.netto) return { fout: 'De spaarinleg is hoger dan het netto inkomen. Controleer de invoer.' };
+      const cbi = v.netto - inleg;
+      rijen.push(['Structurele spaarinleg per maand', fmt.euro(-inleg)]);
+      rijen.push(['Consumptief besteedbaar inkomen per maand', fmt.euro(cbi), 'som']);
+      rijen.push(['Spaarquote (deel van het netto inkomen)', fmt.pct(inleg / v.netto * 100, 1)]);
+      rijen.push(['CBI per jaar', fmt.euro(cbi * 12)]);
+      return { lbl: 'CBI per maand', groot: fmt.euro(cbi), onder: fmt.pct(cbi / v.netto * 100, 1) + ' van het netto maandinkomen', rijen, signalen };
+    },
+    uitleg: 'CBI = netto maandinkomen − structurele spaarinleg voor buffer- of vermogensopbouw. Bij berekening uit de saldi: spaarinleg = (eindsaldo − beginsaldo − eenmalige stortingen − rente en koerswinst − reserveringen voor een consumptief doel) / aantal maanden. Sparen voor een auto, vakantie of verbouwing is uitgestelde consumptie en telt niet als spaarinleg. Werkdefinitie volgens consumptief-besteedbaar-inkomen.nl.',
+    letop: 'Het CBI is een werkdefinitie voor de adviespraktijk, geen wettelijk of toezichtrechtelijk begrip: het staat niet in de Tijdelijke regeling hypothecair krediet of het Bgfo en vervangt de leennormen niet. Het kan een gemotiveerde afwijking van de leennorm (explain) ondersteunen, maar is daar geen zelfstandige grondslag voor. De spaarcapaciteit is ook de buffer van het huishouden. Onderbouw met rekeningafschriften over minimaal twaalf maanden.'
+  });
 })(window.RT);
