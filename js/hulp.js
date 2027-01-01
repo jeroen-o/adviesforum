@@ -134,6 +134,14 @@
       var SB = window.SUPPORT_EBLINQX_BASIS || '', sup = null, ss = 0;
       (window.SUPPORT_EBLINQX || []).forEach(function (r) { var s = score(q, r[1], r[3]); if (s > ss) { ss = s; sup = r; } });
       if (sup && ss >= 1.5) kbHtml += '<div class="bron-sup klein" style="margin-top:12px;padding-top:10px;border-top:1px solid var(--lijn)"><b>Uit de supportsite van Blinqx (' + esc(sup[0]) + '):</b> <a href="' + esc(SB + sup[2]) + '" target="_blank" rel="noopener">' + esc(sup[1]) + '</a>' + (sup[3] ? '<br><span class="klein">' + esc(sup[3]) + '</span>' : '') + '</div>';
+      /* Begrip en rekenhulp van Adviesforum: het best passende begrip uit de begrippenlijst (zoals CBI) en de best passende rekenhulp. */
+      var beg = null, bgs = 0, rek = null, rks = 0;
+      (window.BEGRIPPEN || []).forEach(function (b) { var s = score(q, b.term + ' ' + (b.zoek || []).join(' '), b.uitleg); if (s > bgs) { bgs = s; beg = b; } });
+      (window.REKENTOOLS || []).forEach(function (r) { var s = score(q, r.naam + ' ' + (r.kw || ''), r.tekst); if (s > rks) { rks = s; rek = r; } });
+      var begSlug = function (t) { return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); };
+      if ((beg && bgs >= 1.5) || (rek && rks >= 1.5)) kbHtml += '<div class="bron-af klein" style="margin-top:12px;padding-top:10px;border-top:1px solid var(--lijn)">' +
+        (beg && bgs >= 1.5 ? '<p style="margin:0 0 6px"><b>Begrip:</b> <a href="begrippen/#' + esc(begSlug(beg.term)) + '" target="_blank" rel="noopener">' + esc(beg.term) + '</a><br><span class="klein">' + esc(kort(beg.uitleg, 220)) + '</span></p>' : '') +
+        (rek && rks >= 1.5 ? '<p style="margin:0"><b>Rekenhulp:</b> <a href="' + esc(rek.url) + '" target="_blank" rel="noopener">' + esc(rek.naam) + '</a><br><span class="klein">' + esc(rek.tekst) + '</span></p>' : '') + '</div>';
       /* Acception (acception.nl): de twee best passende pagina's met voorwaarden per onderwerp of geldverstrekker. Afgeschermde
        * pagina's per geldverstrekker en de homepage tellen niet mee; de inhoud en de bronnen staan op Acception zelf. */
       var AB = window.ACCEPTION_BASIS || 'https://acception.nl/', acc = [];
