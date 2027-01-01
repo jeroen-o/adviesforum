@@ -52,3 +52,12 @@ test('hulppaneel toont pagina van Acception bij een voorwaardenvraag', async ({ 
   await expect(blok).toContainText('Uit Acception', { timeout: 20000 });
   await expect(blok.locator('.bron-acc a[href^="https://acception.nl/fundering"]').first()).toBeVisible();
 });
+
+test('hulppaneel toont begrip en rekenhulp CBI bij een vraag over besteedbaar inkomen', async ({ page }) => {
+  await page.goto('/hulp.html');
+  await page.fill('#vraag', 'Hoe bereken ik het consumptief besteedbaar inkomen (CBI) van mijn klant?');
+  await page.getByRole('button', { name: 'Zoek een antwoord' }).click();
+  const blok = page.locator('#kb-antwoord .bron-af');
+  await expect(blok.locator('a[href="begrippen/#consumptief-besteedbaar-inkomen-cbi"]')).toBeVisible({ timeout: 20000 });
+  await expect(blok.locator('a[href="rekentools.html#cbi"]')).toBeVisible();
+});
